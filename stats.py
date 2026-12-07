@@ -17,17 +17,16 @@ from config import (
 @dataclass
 class SkinStats:
     market_hash_name: str
-    best_source: str
-    buy_price: float          # c_i (USD)
-    target_price: float       # s_i = 1.05 * skinsback_price (USD)
-    max_buy_qty: int          # count на лучшей площадке
-    total_listings: int       # N_i по всем площадкам продажи
-    steam_10d_vol: float | None  # V_i
-    competitiveness: float    # C_i в [0, 1]
-    lambda_demand: float      # итоговое lambda_i
-    sell_probs: list[float]          # P(D_i >= k) для k = 1..max_buy_qty
-    marginal_profits: list[float]    # Delta Pi_i(k)
-    rois: list[float]                # Delta Pi_i(k) / c_i
+    target_price: float              # s_i = 1.05 * skinsback_price (USD)
+    total_listings: int              # N_i по всем площадкам продажи
+    steam_10d_vol: float | None      # V_i
+    competitiveness: float           # C_i в [0, 1]
+    lambda_demand: float             # итоговое lambda_i
+    sources: list[str]               # площадки для шагов k = 1..K (от дешёвой к дорогой)
+    buy_prices: list[float]          # c_{i,k} — минимальная цена на k-й площадке (USD)
+    sell_probs: list[float]          # P(D_i >= k)
+    marginal_profits: list[float]    # прирост ожидаемой прибыли от k-го экземпляра
+    rois: list[float]                # marginal_profits[k-1] / buy_prices[k-1]
 
 
 def _to_float(val: Any) -> float | None:
@@ -63,7 +62,6 @@ def _calc_competitiveness(history_series: dict[str, Any], target_price: float) -
     if not history_series:
         return 0.0
 
-    # Сортируем по ключу (timestamp/дата) и берём последние HISTORY_WINDOW_DAYS точек
     sorted_items = sorted(history_series.items(), key=lambda x: str(x[0]))[-HISTORY_WINDOW_DAYS:]
     prices = [float(p) for _, p in sorted_items if p is not None]
     if not prices:
@@ -79,7 +77,10 @@ def build_skin_stats(
     metas_200: list[dict[str, Any]],
     skinsback_prices: dict[str, float],
 ) -> list[SkinStats]:
-    """Рассчитывает параметры спроса Пуассона и маржинальную прибыль для оптимизатора."""
+    """
+    Рассчитывает параметры спроса Пуассона и цепочку закупки по 1 экземпляру
+    с каждой площадки (в порядке возрастания минимальной цены).
+    """
     metas_map = {m["market_hash_name"]: m for m in metas_200}
     history_data = history_200.get("data", {})
     results: list[SkinStats] = []
@@ -92,8 +93,8 @@ def build_skin_stats(
 
         target_price = sb_price * TARGET_MARKUP
 
-        # Фильтруем только площадки продажи (исключаем *_buy ордера) и валидные цены
-        valid_offers = []
+        # Собираем предложения по всем площадкам (1 экземпляр по min-цене с площадки)
+        valid_offers: list[tuple[float, str]] = []
         total_listings = 0
         for p in item.get("prices", []):
             provider = p.get("provider_key", "")
@@ -104,13 +105,13 @@ def build_skin_stats(
 
             price_usd = raw_price / PRICE_DIVISOR
             total_listings += count
-            valid_offers.append((price_usd, count, provider))
+            valid_offers.append((price_usd, provider))
 
         if not valid_offers or total_listings == 0:
             continue
 
-        # Лучшая площадка для закупки (минимальная цена)
-        best_price, max_buy_qty, best_source = min(valid_offers, key=lambda x: x[0])
+        # Сортируем площадки от самой дешёвой к более дорогой
+        valid_offers.sort(key=lambda x: x[0])
 
         # 1. Потенциальный объём спроса D_hat
         steam_10d = _extract_steam_10d(item, metas_map.get(name))
@@ -125,28 +126,31 @@ def build_skin_stats(
         if lambda_i <= 0:
             continue
 
-        # 3. Распределение Пуассона и дельта прибыли по шагам k = 1..max_buy_qty
-        # Обрезаем расчёт, как только Delta Pi_i(k) становится <= 0
-        k_values = list(range(1, max_buy_qty + 1))
+        # 3. Вероятность продажи k-го экземпляра и маржинальная прибыль на k-й площадке
+        k_values = list(range(1, len(valid_offers) + 1))
         raw_probs = poisson.sf([k - 1 for k in k_values], mu=lambda_i)
 
+        sources: list[str] = []
+        buy_prices: list[float] = []
         sell_probs: list[float] = []
         marginal_profits: list[float] = []
         rois: list[float] = []
 
         unsold_salvage_ratio = 1.0 - UNSOLD_DISCOUNT  # 0.85
-        for prob in raw_probs:
+        for (buy_price, provider), prob in zip(valid_offers, raw_probs):
             sell_prob = float(prob)
             marginal_profit = (
-                (target_price - unsold_salvage_ratio * best_price) * sell_prob
-                - UNSOLD_DISCOUNT * best_price
+                (target_price - unsold_salvage_ratio * buy_price) * sell_prob
+                - UNSOLD_DISCOUNT * buy_price
             )
             if marginal_profit <= 0:
                 break
 
+            sources.append(provider)
+            buy_prices.append(buy_price)
             sell_probs.append(sell_prob)
             marginal_profits.append(marginal_profit)
-            rois.append(marginal_profit / best_price)
+            rois.append(marginal_profit / buy_price)
 
         if not marginal_profits:
             continue
@@ -154,14 +158,13 @@ def build_skin_stats(
         results.append(
             SkinStats(
                 market_hash_name=name,
-                best_source=best_source,
-                buy_price=best_price,
                 target_price=target_price,
-                max_buy_qty=len(marginal_profits),
                 total_listings=total_listings,
                 steam_10d_vol=steam_10d,
                 competitiveness=comp,
                 lambda_demand=lambda_i,
+                sources=sources,
+                buy_prices=buy_prices,
                 sell_probs=sell_probs,
                 marginal_profits=marginal_profits,
                 rois=rois,

@@ -2,7 +2,6 @@ import csv
 import heapq
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
 
 from config import BUDGET_USD, RESULT_TABLE_FILE
 from stats import SkinStats
@@ -16,7 +15,6 @@ class PortfolioItem:
     quantity: int
     total_cost: float
     target_price: float
-    expected_sold_qty: float
     expected_sell_share: float
     expected_profit: float
 
@@ -24,6 +22,7 @@ class PortfolioItem:
 @dataclass
 class PortfolioSummary:
     items: list[PortfolioItem]
+    unique_skins_count: int
     total_spent: float
     remaining_budget: float
     total_items_qty: int
@@ -38,12 +37,13 @@ def optimize_portfolio(
     budget: float = BUDGET_USD,
 ) -> PortfolioSummary:
     """
-    Жадный алгоритм выбора оптимального портфеля скинов по максимизации ROI_i(k).
+    Жадный алгоритм выбора оптимального портфеля по максимизации ROI_i(k)
+    с ограничением не более 1 экземпляра на площадку.
     """
-    # Max-heap хранит кортежи: (-roi, skin_idx, k), где k — 1-based номер экземпляра
+    # Max-heap хранит кортежи: (-roi, skin_idx, k), где k — 1-based номер экземпляра (площадки)
     heap: list[tuple[float, int, int]] = []
     for idx, skin in enumerate(skin_stats):
-        if skin.rois and skin.buy_price <= budget:
+        if skin.rois and skin.buy_prices[0] <= budget:
             heapq.heappush(heap, (-skin.rois[0], idx, 1))
 
     bought_qty: dict[int, int] = {}
@@ -52,16 +52,17 @@ def optimize_portfolio(
     while heap:
         neg_roi, idx, k = heapq.heappop(heap)
         skin = skin_stats[idx]
+        price_k = skin.buy_prices[k - 1]
 
-        # Если текущий скин не помещается в остаток бюджета — пропускаем и пробуем более дешёвые
-        if skin.buy_price > remaining_budget:
+        # Если k-й экземпляр не влезает в остаток бюджета, k+1 тем более не влезет (цена растёт)
+        if price_k > remaining_budget:
             continue
 
         bought_qty[idx] = k
-        remaining_budget -= skin.buy_price
+        remaining_budget -= price_k
 
-        # Добавляем следующий экземпляр (k + 1) этого же скина, если он есть и вписывается в бюджет
-        if k < len(skin.rois) and skin.buy_price <= remaining_budget:
+        # Добавляем следующий экземпляр (k + 1) со следующей по дешевизне площадки
+        if k < len(skin.rois) and skin.buy_prices[k] <= remaining_budget:
             heapq.heappush(heap, (-skin.rois[k], idx, k + 1))
 
     items: list[PortfolioItem] = []
@@ -72,41 +73,39 @@ def optimize_portfolio(
 
     for idx, qty in bought_qty.items():
         skin = skin_stats[idx]
-        cost = skin.buy_price * qty
-        exp_sold = sum(skin.sell_probs[:qty])
-        exp_profit = sum(skin.marginal_profits[:qty])
-        sell_share = exp_sold / qty
+        for step in range(qty):
+            buy_price = skin.buy_prices[step]
+            sell_prob = skin.sell_probs[step]
+            exp_profit = skin.marginal_profits[step]
 
-        items.append(
-            PortfolioItem(
-                market_hash_name=skin.market_hash_name,
-                source=skin.best_source,
-                buy_price=round(skin.buy_price, 4),
-                quantity=qty,
-                total_cost=round(cost, 2),
-                target_price=round(skin.target_price, 4),
-                expected_sold_qty=round(exp_sold, 2),
-                expected_sell_share=round(sell_share, 4),
-                expected_profit=round(exp_profit, 2),
+            items.append(
+                PortfolioItem(
+                    market_hash_name=skin.market_hash_name,
+                    source=skin.sources[step],
+                    buy_price=round(buy_price, 4),
+                    quantity=1,
+                    total_cost=round(buy_price, 2),
+                    target_price=round(skin.target_price, 4),
+                    expected_sell_share=round(sell_prob, 4),
+                    expected_profit=round(exp_profit, 2),
+                )
             )
-        )
 
-        total_spent += cost
-        total_target_revenue += skin.target_price * qty
-        total_expected_profit += exp_profit
-        total_items_qty += qty
+            total_spent += buy_price
+            total_target_revenue += skin.target_price
+            total_expected_profit += exp_profit
+            total_items_qty += 1
 
     # Сортируем итоговую таблицу по убыванию ожидаемой прибыли
     items.sort(key=lambda x: x.expected_profit, reverse=True)
 
-    # Точка безубыточности (доля продаж p, при которой прибыль портфеля = 0):
-    # p * R + 0.85 * (1 - p) * C = C  =>  p = 0.15 * C / (R - 0.85 * C)
     denom = total_target_revenue - 0.85 * total_spent
     breakeven_share = (0.15 * total_spent / denom) if denom > 0 else 0.0
     expected_roi = (total_expected_profit / total_spent) if total_spent > 0 else 0.0
 
     return PortfolioSummary(
         items=items,
+        unique_skins_count=len(bought_qty),
         total_spent=round(total_spent, 2),
         remaining_budget=round(budget - total_spent, 2),
         total_items_qty=total_items_qty,
@@ -170,7 +169,10 @@ def save_portfolio_csv(
 
 def print_summary(summary: PortfolioSummary) -> None:
     """Выводит сводку портфеля в консоль."""
-    print(f"Позиций в закупке: {len(summary.items)} (всего экземпляров: {summary.total_items_qty})")
+    print(
+        f"Уникальных скинов: {summary.unique_skins_count} | "
+        f"Строк (лотов) в закупке: {summary.total_items_qty}"
+    )
     print(f"Потрачено: ${summary.total_spent:,.2f} | Остаток бюджета: ${summary.remaining_budget:,.2f}")
     print(f"Ожидаемая прибыль: ${summary.total_expected_profit:,.2f} (ROI: {summary.expected_roi:.2%})")
     print(f"Точка безубыточности по доле продаж: {summary.breakeven_sell_share:.2%}")
