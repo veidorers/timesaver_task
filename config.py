@@ -14,7 +14,7 @@ HISTORY_FILE = RAW_DATA_DIR / "items_prices_history.json"
 METAS_FILE = RAW_DATA_DIR / "items_metas.json"
 
 # Файл с временной меткой - когда был сделан последний запрос к API
-FETCH_META_FILE = RAW_DATA_DIR / "fetch_meta.json"
+FETCH_META_FILE = PROCESSED_DATA_DIR / "fetch_meta.json"
 
 # Промежуточные отфильтрованные файлы 
 PRICES_200_FILE = PROCESSED_DATA_DIR / "items_prices_200.json"
@@ -41,4 +41,4 @@ WEIGHT_LISTINGS = 0.90
 WEIGHT_STEAM = 0.10
 HISTORY_WINDOW_DAYS = 30
 
-FETCH_FROM_API = False  # True — качать свежие данные с API; False — брать из локальных JSON
+FETCH_FROM_API = True  # True — качать свежие данные с API; False — брать из локальных JSON
