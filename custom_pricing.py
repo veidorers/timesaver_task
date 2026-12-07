@@ -39,7 +39,7 @@ def _calc_competitiveness(history_series: dict[str, Any], price: float) -> float
     if not history_series:
         return 0.0
     sorted_items = sorted(history_series.items(), key=lambda x: str(x[0]))[-HISTORY_WINDOW_DAYS:]
-    prices = [float(p) for _, p in sorted_items if p is not None]
+    prices = [float(p) / PRICE_DIVISOR for _, p in sorted_items if p is not None]
     if not prices:
         return 0.0
     return sum(1 for p in prices if p >= price) / len(prices)
