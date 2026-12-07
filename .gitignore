@@ -1,0 +1,6 @@
+.DS_STORE
+.env
+__pycache__/
+data/raw/items_metas.json
+data/raw/items_prices_history.json
+data/raw/items_prices.json
