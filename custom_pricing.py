@@ -16,8 +16,6 @@ from config import (
 )
 from optimizer import PortfolioSummary
 
-REFERENCE_PROVIDERS = ("csfloat", "buff163", "skinport", "dmarket", "youpin")
-
 
 @dataclass
 class CustomPriceCandidate:
@@ -67,19 +65,16 @@ def _eval_expected_profit(
     base_demand: float,
     history_series: dict[str, Any],
 ) -> float:
-    """Пересчитывает ожидаемую прибыль позиции при новой цене продажи."""
+    """Рассчитывает ожидаемую прибыль позиции при заданной цене продажи."""
     comp = _calc_competitiveness(history_series, sell_price)
     lambda_i = base_demand * comp
     if lambda_i <= 0:
-        # Ничего не продастся — вся партия уйдёт по цене закупки -15%
         return -UNSOLD_DISCOUNT * total_cost
 
     probs = poisson.sf(list(range(qty)), mu=lambda_i)
     expected_sold = float(sum(probs))
-    unsold_salvage = 1.0 - UNSOLD_DISCOUNT  # 0.85
-    return (sell_price - unsold_salvage * (total_cost / qty)) * expected_sold - UNSOLD_DISCOUNT * (
-        total_cost - (total_cost / qty) * expected_sold
-    )
+    unsold_salvage = 1.0 - UNSOLD_DISCOUNT
+    return (sell_price - unsold_salvage * (total_cost / qty)) * expected_sold - UNSOLD_DISCOUNT * total_cost
 
 
 def find_top_custom_prices(
@@ -89,10 +84,7 @@ def find_top_custom_prices(
     metas_200: list[dict[str, Any]],
     top_n: int = 3,
 ) -> list[CustomPriceCandidate]:
-    """
-    Находит топ-N позиций из портфеля, для которых замена фиксированного таргета
-    на рыночную цену даёт максимальный прирост ожидаемой прибыли.
-    """
+    """Подбирает топ-N позиций из портфеля с максимальным приростом прибыли при смене таргета."""
     prices_map = {p["market_hash_name"]: p for p in prices_200}
     metas_map = {m["market_hash_name"]: m for m in metas_200}
     history_data = history_200.get("data", {})
@@ -105,7 +97,6 @@ def find_top_custom_prices(
         if not price_item:
             continue
 
-        # Собираем котировки конкурентов
         comp_prices: dict[str, float] = {}
         total_listings = 0
         for p in price_item.get("prices", []):
@@ -116,8 +107,7 @@ def find_top_custom_prices(
                 continue
             price_usd = float(raw_price) / PRICE_DIVISOR
             total_listings += count
-            if provider in REFERENCE_PROVIDERS:
-                comp_prices[provider] = price_usd
+            comp_prices[provider] = price_usd
 
         if not comp_prices or total_listings == 0:
             continue
@@ -130,22 +120,28 @@ def find_top_custom_prices(
 
         hist_series = history_data.get(name, {})
         ref_values = sorted(comp_prices.values())
-        comp_min = ref_values[0]
-        comp_med = ref_values[len(ref_values) // 2]
+        market_med = ref_values[len(ref_values) // 2]
 
-        # Формируем сетку реалистичных цен вокруг конкурентов (чуть ниже и выше median конкурентов)
-        multipliers = (0.96, 0.98, 1.00, 1.02, 1.04)
+        raw_grid = {
+            round(market_med * 0.98, 2),
+            round(market_med * 1.00, 2),
+            round(market_med * 1.02, 2),
+            round(agg.target_price * 1.03, 2),
+            round(agg.target_price * 1.06, 2),
+            round(agg.target_price * 1.10, 2),
+        }
+
         grid = {
             price
-            for m in multipliers
-            if (price := round(comp_med * m, 2)) > agg.avg_buy_price
+            for price in raw_grid
+            if price > agg.avg_buy_price
             and abs(price - agg.target_price) / agg.target_price >= 0.01
         }
 
         best_price = None
         best_new_profit = agg.expected_profit
 
-        for test_price in grid:
+        for test_price in sorted(grid):
             new_profit = _eval_expected_profit(
                 qty=agg.quantity,
                 total_cost=agg.total_cost,
@@ -153,7 +149,7 @@ def find_top_custom_prices(
                 base_demand=base_demand,
                 history_series=hist_series,
             )
-            if new_profit > best_new_profit:
+            if new_profit - best_new_profit >= 0.01:
                 best_new_profit = new_profit
                 best_price = test_price
 
@@ -165,18 +161,27 @@ def find_top_custom_prices(
         comp_str = ", ".join(f"{k}: ${v:.2f}" for k, v in sorted(comp_prices.items(), key=lambda x: x[1]))
 
         if best_price > agg.target_price:
-            direction = "Повышение (таргет занижен)"
-            rationale = (
-                f"Таргет (${agg.target_price:.2f}) существенно ниже низа ликвидного рынка "
-                f"(мин. конкурент ${comp_min:.2f}). Поднимаем цену до ${best_price:.2f} "
-                f"(на 1% ниже конкурентов), сохраняя высокую скорость выкупа и забирая доп. маржу."
-            )
+            if agg.target_price < market_med:
+                direction = "Повышение (таргет ниже рынка)"
+                rationale = (
+                    f"Таргет (${agg.target_price:.2f}) ниже медианной цены на маркетплейсах (${market_med:.2f}). "
+                    f"Повышение до ${best_price:.2f} ({change_pct:+.1%}) подтягивает цену к рынку и увеличивает маржу "
+                    f"без заметной потери скорости продаж."
+                )
+            else:
+                direction = "Повышение (запас по 30д истории)"
+                rationale = (
+                    f"Несмотря на более низкие текущие котировки кэш-площадок (медиана ${market_med:.2f}), "
+                    f"30-дневная история цен держится выше таргета (${agg.target_price:.2f}). "
+                    f"Повышение до ${best_price:.2f} ({change_pct:+.1%}) сохраняет высокую вероятность выкупа за 10 дней "
+                    f"и увеличивает итоговую маржу."
+                )
         else:
-            direction = "Снижение (таргет завышен)"
+            direction = "Снижение (таргет выше рынка)"
             rationale = (
-                f"Таргет (${agg.target_price:.2f}) выше актуальных цен конкурентов "
-                f"(медиана ${comp_med:.2f}), высок риск уйти в уценку -15%. Снижаем до ${best_price:.2f}, "
-                f"чтобы попасть в рынок и гарантированно реализовать партию за 10 дней."
+                f"Таргет (${agg.target_price:.2f}) выше актуальной рыночной медианы (${market_med:.2f}), "
+                f"поэтому велик риск уйти в уценку -15%. Снижение до ${best_price:.2f} ({change_pct:+.1%}) "
+                f"выравнивает цену с конкурентами и повышает вероятность продажи партии в срок."
             )
 
         candidates.append(
@@ -204,7 +209,7 @@ def save_custom_prices_csv(
     candidates: list[CustomPriceCandidate],
     filepath: Path = CUSTOM_PRICES_FILE,
 ) -> None:
-    """Сохраняет топ-3 позиции со своей ценой для второго листа итоговой таблицы."""
+    """Сохраняет выбранные позиции с индивидуальной ценой в CSV."""
     filepath.parent.mkdir(parents=True, exist_ok=True)
     headers = [
         "Позиция",
