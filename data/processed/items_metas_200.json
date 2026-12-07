@@ -1,8 +1,8 @@
 [
   {
     "market_hash_name": "★ Butterfly Knife | Gamma Doppler (Factory New) - Phase 1",
-    "marketcap": 873492450,
-    "rank": 58,
+    "marketcap": 873647940,
+    "rank": 60,
     "count": 6760,
     "render": "butterfly-knife-gamma-doppler-phase-1_0.07.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
@@ -15,13 +15,13 @@
     "liquidity": 56,
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase1.vcompmat",
-    "steam_history_scraped_at": 1784907218292,
+    "steam_history_scraped_at": 1796625723363,
     "buff_market_id": 20421
   },
   {
     "market_hash_name": "M4A4 | Howl (Minimal Wear)",
-    "marketcap": 928507587,
-    "rank": 46,
+    "marketcap": 938652792,
+    "rank": 48,
     "count": 2247,
     "description": "More accurate but less damaging than its AK-47 counterpart, the M4A4 is the full-auto assault rifle of choice for CTs. It has been custom painted with the image of a snarling wolf.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afVSKP-EAm6extF6ueZhW2exwkl2tmTXwt39eCiUPQR2DMN4TOVetUK8xoLgM-K341eM2otDnC6okGoXufBz_TAB",
@@ -37,12 +37,12 @@
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhjxszFJTwT09S5g4yCmfDLP7LWnn8f65Mli7DH9tXziQTgqUY4YmmnINSUJwQ-YVnT_wS7yOzngMW07ZrOmmwj5HeObpQQtA",
     "liquidity": 77,
     "vcompmatFile": "/weapons/paints/legacy/cu_m4a1_howling.vcompmat",
-    "steam_history_scraped_at": 1784905189607
+    "steam_history_scraped_at": 1796623815800
   },
   {
     "market_hash_name": "★ Karambit | Marble Fade (Factory New)",
-    "marketcap": 919289841,
-    "rank": 49,
+    "marketcap": 919190919,
+    "rank": 51,
     "count": 12365,
     "render": "karambit-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1idwPx0vORWSSi3kCIrujqNjsGveH2RaVRxX5ohEe4Juhawm4fiM-ji4APf2YMXmSz_hyoduytv4uhWT-N7rfLHGBJ4",
@@ -62,12 +62,12 @@
     "steam_last_30d": 324,
     "steam_last_7d": 13,
     "liquidity": 62,
-    "steam_history_scraped_at": 1784906979167
+    "steam_history_scraped_at": 1796625460324
   },
   {
     "market_hash_name": "★ Butterfly Knife | Tiger Tooth (Factory New)",
-    "marketcap": 1168087617,
-    "rank": 24,
+    "marketcap": 1186336851,
+    "rank": 23,
     "count": 15182,
     "render": "butterfly-knife-tiger-tooth_0.06.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2mv1edxtfNWQDuymxoijDGMnYftb3mfOg8hAsFzRrYCtxKxxtPlZOnl5gaM3ogQmX_7jnkdvHppseoGVvI7uvqAJhUGkWs",
@@ -87,12 +87,12 @@
     "liquidity": 61,
     "steam_last_90d": 290,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907212564
+    "steam_history_scraped_at": 1796625730933
   },
   {
     "market_hash_name": "★ Butterfly Knife | Marble Fade (Factory New)",
-    "marketcap": 1489995024,
-    "rank": 10,
+    "marketcap": 1496596364,
+    "rank": 11,
     "count": 15141,
     "render": "butterfly-knife-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvzO9ksu1scC-ykRgYvzSCkpu3JCrBPVMkCZIiFLUC40S-l9DkZerg4Qfc3Y9DzCuo3SlK6ydv5e9UA71lpPNwsjHPzA",
@@ -112,12 +112,12 @@
     "steam_last_90d": 160,
     "steam_last_30d": 157,
     "steam_last_7d": 12,
-    "steam_history_scraped_at": 1784907213189
+    "steam_history_scraped_at": 1796625717841
   },
   {
     "market_hash_name": "★ Butterfly Knife | Doppler (Factory New) - Phase 2",
     "marketcap": 952435852,
-    "rank": 44,
+    "rank": 45,
     "count": 3122,
     "render": "butterfly-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvxeFmoO1sXRajnRw0tm-6mLD1KCzPKhh2DMckEeYNshC6koe1Munq5AbbitgTyyX6jixL7i5qteYLA6Mh-vWGkUifZkSF3e67",
@@ -130,13 +130,13 @@
     "trades_180d": null,
     "liquidity": 54,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2_b.vcompmat",
-    "steam_history_scraped_at": 1784907221447,
+    "steam_history_scraped_at": 1796625730882,
     "buff_market_id": 4698
   },
   {
     "market_hash_name": "★ Butterfly Knife | Doppler (Factory New) - Phase 4",
     "marketcap": 635844928,
-    "rank": 106,
+    "rank": 110,
     "count": 3024,
     "render": "butterfly-knife-doppler-phase-4_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvxeFmoO1sXRajnRw0tmm6lob-KT-JPVQpA5d3Q7IM4Ra_ltLgN7jn4wKPi41Nyyir3CpK6H1vt7xWAKt0qLqX0V-7tNsN5g",
@@ -149,12 +149,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "liquidity": 53,
-    "steam_history_scraped_at": 1784907216004,
+    "steam_history_scraped_at": 1796625721999,
     "buff_market_id": 4698
   },
   {
     "market_hash_name": "★ Butterfly Knife | Slaughter (Factory New)",
-    "marketcap": 683326339,
+    "marketcap": 687777932,
     "rank": 96,
     "count": 6891,
     "render": "butterfly-knife-slaughter_0.07.png",
@@ -175,11 +175,11 @@
     "steam_last_30d": 63,
     "steam_last_90d": 63,
     "steam_last_7d": 3,
-    "steam_history_scraped_at": 1784907193452
+    "steam_history_scraped_at": 1796625702064
   },
   {
     "market_hash_name": "M4A1-S | Fade (Factory New)",
-    "marketcap": 1119340537,
+    "marketcap": 1119935434,
     "rank": 30,
     "count": 84985,
     "market_first_date": 1728547200000,
@@ -195,7 +195,7 @@
     "description": "With a smaller magazine than its unmuffled counterpart, the silenced M4A1 provides quieter shots with less recoil and better accuracy. It has been painted by airbrushing transparent paints that fade together over a chrome base coat.\\n\\nThis isn't just a weapon, it's a conversation piece - Imogen, Arms Dealer In Training",
     "vcompmatFile": "/weapons/paints/set_realism_camo/aa_fade_m4a1s.vcompmat",
     "liquidity": 68,
-    "steam_history_scraped_at": 1784909169910,
+    "steam_history_scraped_at": 1796629562997,
     "steam_last_90d": 2014,
     "steam_last_30d": 581,
     "steam_last_7d": 180,
@@ -204,7 +204,7 @@
   {
     "market_hash_name": "★ M9 Bayonet | Doppler (Factory New) - Phase 3",
     "marketcap": 627209275,
-    "rank": 110,
+    "rank": 116,
     "count": 9578,
     "render": "m9-bayonet-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_up5oPFlSjuMhRUmoDjWpYPwJiPTcFBzDcQhFuJf4BiwmtzmP7iw5QXc3YsUzn6oiikauCg44uoEAqQl_6bJz1aWfAW50lg",
@@ -217,13 +217,13 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
-    "steam_history_scraped_at": 1784907029168,
+    "steam_history_scraped_at": 1796625507904,
     "buff_market_id": 6884
   },
   {
     "market_hash_name": "★ Bayonet | Doppler (Factory New) - Phase 2",
-    "marketcap": 355499788,
-    "rank": 256,
+    "marketcap": 355351926,
+    "rank": 258,
     "count": 9857,
     "render": "bayonet-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV6BiMOCfC3Wv0eZ3o-Q7cCW6khUz_TjRnNesInvCZ1chXsZ0FLZfsEKxltOyZOzitQLdj40WnCSq3SpO5yt1o7FVDNJZV5E",
@@ -236,7 +236,7 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 55,
-    "steam_history_scraped_at": 1784906829505,
+    "steam_history_scraped_at": 1796625281640,
     "buff_market_id": 16339
   },
   {
@@ -262,12 +262,12 @@
     "steam_last_90d": 20,
     "steam_last_30d": 20,
     "steam_last_7d": 2,
-    "steam_history_scraped_at": 1784907183620
+    "steam_history_scraped_at": 1796625691725
   },
   {
     "market_hash_name": "★ Butterfly Knife | Slaughter (Minimal Wear)",
-    "marketcap": 789602096,
-    "rank": 77,
+    "marketcap": 790408571,
+    "rank": 78,
     "count": 8961,
     "render": "butterfly-knife-slaughter_0.15.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qv2-t0ouBWQyC0nQlp4G_dmdauIC_DPQBzDpclRLINsEXsx92yP7jq7gXd2t1NzCT3iCwc6TErvbhfNpboFw",
@@ -287,7 +287,7 @@
     "steam_last_30d": 118,
     "steam_last_24h": 2,
     "steam_last_7d": 8,
-    "steam_history_scraped_at": 1784907200751
+    "steam_history_scraped_at": 1796625702898
   },
   {
     "market_hash_name": "★ M9 Bayonet | Doppler (Factory New) - Phase 4",
@@ -305,13 +305,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907029292,
+    "steam_history_scraped_at": 1796625508810,
     "buff_market_id": 6884
   },
   {
     "market_hash_name": "M4A4 | Howl (Field-Tested)",
-    "marketcap": 884895744,
-    "rank": 56,
+    "marketcap": 844735720,
+    "rank": 69,
     "count": 2323,
     "description": "More accurate but less damaging than its AK-47 counterpart, the M4A4 is the full-auto assault rifle of choice for CTs. It has been custom painted with the image of a snarling wolf.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0P_6afVSKP-EAm6extF7teVgWiT9wh5_5zyAwo6oeSrDawUkCMN0QbEM5BO-wNazMe3qsgHZg4wQyy-t2jQJsHi3nDJ37A",
@@ -331,12 +331,12 @@
     "steam_last_30d": 1,
     "vcompmatFile": "/weapons/paints/legacy/cu_m4a1_howling.vcompmat",
     "liquidity": 54,
-    "steam_history_scraped_at": 1784905189054
+    "steam_history_scraped_at": 1796623816252
   },
   {
     "market_hash_name": "★ Sport Gloves | Hedge Maze (Field-Tested)",
-    "marketcap": 1848153203,
-    "rank": 6,
+    "marketcap": 1867353550,
+    "rank": 5,
     "count": 6389,
     "render": "sport-gloves-hedge-maze_0.38.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Tk5UvzWCL2kpn2-DFk_OKherB0H_eBC2Ke_uNztOh8QmexzEwm5W3UnompICqQaFJxApt5EeZc4EO4kYayZuPitlHfjopNyy79kGoXufl0mJ2_",
@@ -355,12 +355,12 @@
     "steam_last_24h": 2,
     "steam_last_90d": 7,
     "steam_last_30d": 7,
-    "steam_history_scraped_at": 1784907507668
+    "steam_history_scraped_at": 1796626063103
   },
   {
     "market_hash_name": "★ Sport Gloves | Ultra Violent (Battle-Scarred)",
-    "marketcap": 28513663,
-    "rank": 3375,
+    "marketcap": 25876980,
+    "rank": 3644,
     "count": 584,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_sport_tech_gradient_bright.vcompmat",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching.",
@@ -371,15 +371,15 @@
   },
   {
     "market_hash_name": "★ Skeleton Knife | Tiger Tooth (Factory New)",
-    "marketcap": 305388155,
-    "rank": 307,
+    "marketcap": 305495154,
+    "rank": 308,
     "count": 13375,
     "buff_market_id": 33521,
     "texture": "tiger_psd_7dbb6a26.png",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been anodized orange and hand-etched in a tiger stripe pattern.\\n\\nLike the tiger it is rare... like the tiger it is deadly...",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SAFiEyOlzot5mXSi9khgYvzSCkpu3dyjBagAlXMB4R-YOt0OxlIe2ZuuztQXdjNhAySn52i5Mv3tj5rlRUb1lpPPHmhG_Tw",
     "market_first_date": 1744477200000,
-    "steam_history_scraped_at": 1784912357903,
+    "steam_history_scraped_at": 1796630743459,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfwPjNfThW49KJlY60g_7zNqnumXlQ5sJ0teXI8oThxgK3rUdqZj-hLISUdgNtaF6DqwC_kLzvhpHvuZnMziZnv3F27XqLzBWpwUYbRABbpl4",
     "liquidity": 60,
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
@@ -391,7 +391,7 @@
   {
     "market_hash_name": "★ Butterfly Knife | Doppler (Factory New) - Phase 1",
     "marketcap": 506168261,
-    "rank": 157,
+    "rank": 159,
     "count": 3076,
     "render": "butterfly-knife-doppler-phase-1_0.06.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvxeFmoO1sXRajnRw0tmy6lob-KT-JOgRzAsZ3RuNfs0a5x9HhYuLj4gbbg99NySr6iy4d6C9t4r0EUqF0qLqX0V8wFp5G5A",
@@ -404,13 +404,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
     "liquidity": 49,
-    "steam_history_scraped_at": 1784907213371,
+    "steam_history_scraped_at": 1796625720525,
     "buff_market_id": 4698
   },
   {
     "market_hash_name": "AWP | Fade (Factory New)",
-    "marketcap": 448842383,
-    "rank": 186,
+    "marketcap": 460131308,
+    "rank": 184,
     "count": 8785,
     "render": "awp-fade_0.07_50_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w",
@@ -430,13 +430,14 @@
     "steam_last_7d": 7,
     "liquidity": 54,
     "steam_last_24h": 4,
-    "steam_history_scraped_at": 1784904941170
+    "steam_history_scraped_at": 1796623598500
   },
   {
     "market_hash_name": "★ Butterfly Knife | Gamma Doppler (Factory New) - Phase 4",
-    "marketcap": 853754826,
-    "rank": 65,
+    "marketcap": 861570273,
+    "rank": 61,
     "count": 6755,
+    "steam_history_scraped_at": 1796625724810,
     "render": "butterfly-knife-gamma-doppler-phase-4_0.07.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvxu97veBWSyajhREioQKVko7qJH_4Ml93UtZuQrVe4EOxkNHvYryx5g2L39oXyS6q2ixM5i9s474GUast_6PU3AuXY6p9v8diATcRqA",
@@ -444,12 +445,11 @@
     "texture": "smoke2_psd_cdf5ba83.png",
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase4.vcompmat",
     "liquidity": 58,
-    "steam_history_scraped_at": 1784907219664,
     "buff_market_id": 20421
   },
   {
     "market_hash_name": "★ Sport Gloves | Pandora's Box (Field-Tested)",
-    "marketcap": 1498571379,
+    "marketcap": 1521968877,
     "rank": 9,
     "count": 6393,
     "steam_last_90d": 1,
@@ -469,12 +469,12 @@
     "steam_last_30d": 1,
     "steam_last_24h": 1,
     "vcompmatFile": "/weapons/paints/legacy/sporty_purple.vcompmat",
-    "steam_history_scraped_at": 1784907506926
+    "steam_history_scraped_at": 1796626061938
   },
   {
     "market_hash_name": "★ Sport Gloves | Vice (Battle-Scarred)",
-    "marketcap": 122616159,
-    "rank": 879,
+    "marketcap": 123534148,
+    "rank": 880,
     "count": 6800,
     "render": "sport-gloves-vice_0.80.png",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. These synthetic gloves are crafted from a striking mix pink and blue technical fabrics.",
@@ -493,12 +493,12 @@
     "liquidity": 59,
     "steam_last_90d": 520,
     "steam_last_30d": 390,
-    "steam_history_scraped_at": 1784907510849
+    "steam_history_scraped_at": 1796626068307
   },
   {
     "market_hash_name": "AWP | Asiimov (Field-Tested)",
-    "marketcap": 934522032,
-    "rank": 45,
+    "marketcap": 935344158,
+    "rank": 49,
     "count": 117447,
     "render": "awp-asiimov_0.38_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V6V-Kf2cGFidxOp_pewnF3nhxEt0sGnSzN76dH3GOg9xC8FyEORftRe-x9PuYurq71bW3d8UnjK-0H0YSTpMGQ",
@@ -518,12 +518,12 @@
     "steam_last_30d": 1289,
     "steam_last_90d": 2215,
     "steam_last_24h": 18,
-    "steam_history_scraped_at": 1784904898811
+    "steam_history_scraped_at": 1796623556603
   },
   {
     "market_hash_name": "★ Butterfly Knife | Gamma Doppler (Factory New) - Phase 2",
-    "marketcap": 1006596883,
-    "rank": 38,
+    "marketcap": 1007603701,
+    "rank": 39,
     "count": 6712,
     "trades_7d": null,
     "render": "butterfly-knife-gamma-doppler-phase-2_0.07.png",
@@ -536,13 +536,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase2.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784907215786,
+    "steam_history_scraped_at": 1796625723535,
     "buff_market_id": 20421
   },
   {
     "market_hash_name": "★ M9 Bayonet | Fade (Factory New)",
-    "marketcap": 464708057,
-    "rank": 176,
+    "marketcap": 468522073,
+    "rank": 177,
     "count": 7251,
     "render": "m9-bayonet-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaR_uh3tORWQyC0nQlp4znQytr6cnjFbg8oC8BzRrQK50S-lNDgP-_r5wWP3t5CyX37jCIb7DErvbiJu9Hv_g",
@@ -562,26 +562,27 @@
     "steam_last_30d": 78,
     "steam_last_7d": 9,
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907001763
+    "steam_history_scraped_at": 1796625482431
   },
   {
     "market_hash_name": "★ Nomad Knife | Doppler (Factory New) - Phase 2",
-    "marketcap": 83598738,
-    "rank": 1317,
+    "marketcap": 83807888,
+    "rank": 1320,
     "count": 2789,
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This ergonomic tactical hunting lock-blade knife features composite handle inserts and a broad, sturdy blade, useful for cutting and prying apart material. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1U-uaqZ6t_H_GeMWOf0f56tfNWXyGyhhh1jDGMnYftby6SPAV2X8N3Q7NcsEa_lNezMuPq5wzY2IpHmHn6j3tNvytq5OhXBaY7uvqAC7ut2F0",
-    "steam_history_scraped_at": 1784912378522,
+    "steam_history_scraped_at": 1796630766871,
     "liquidity": 55,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "buff_market_id": 33372
   },
   {
     "market_hash_name": "AK-47 | Bloodsport (Factory New)",
-    "marketcap": 613643169,
-    "rank": 112,
+    "marketcap": 611694426,
+    "rank": 119,
     "count": 52669,
+    "steam_history_scraped_at": 1796623449796,
     "render": "ak-47-bloodsport_0.07_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSIvycAWOD0eFkpN5lRi67gVN15mmDw9egci_EPFAkDMQlTeZe4EXplNa0Yrvr5wbd345GyHioiC4b8G81tFuqg_k_",
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhnwMzJemkV0966m4-PhOf7Ia_ummJW4NE_3rnHpdujjgK28kE5Y2Gid9WWdQ44YVHS-VS9wr--jJG6tJrAzCBh6D5iuyjdE47G3Q",
@@ -599,13 +600,12 @@
     "steam_last_30d": 531,
     "vcompmatFile": "/weapons/paints/legacy/gs_ak47_bloodsport.vcompmat",
     "liquidity": 66,
-    "steam_last_7d": 56,
-    "steam_history_scraped_at": 1784904784245
+    "steam_last_7d": 56
   },
   {
     "market_hash_name": "★ Butterfly Knife | Gamma Doppler (Factory New) - Phase 3",
-    "marketcap": 854459452,
-    "rank": 64,
+    "marketcap": 853900524,
+    "rank": 66,
     "count": 6734,
     "render": "butterfly-knife-gamma-doppler-phase-3_0.07.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
@@ -618,13 +618,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase3.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784907216237,
+    "steam_history_scraped_at": 1796625724024,
     "buff_market_id": 20421
   },
   {
     "market_hash_name": "★ Flip Knife | Doppler (Factory New) - Phase 2",
-    "marketcap": 277550157,
-    "rank": 345,
+    "marketcap": 276537939,
+    "rank": 351,
     "count": 9640,
     "render": "flip-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH_ScHnecxPxJoOloXCzhqhEutDWR1NesJX_BPQV0CsckQeMLtRbrlNOzY-3i41DbitlEzyv2jiob6CZt5ekcEf1ySivHiG0",
@@ -637,13 +637,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784906893647,
+    "steam_history_scraped_at": 1796625358147,
     "buff_market_id": 5953
   },
   {
     "market_hash_name": "★ Butterfly Knife | Lore (Well-Worn)",
     "marketcap": 245563794,
-    "rank": 398,
+    "rank": 400,
     "count": 6053,
     "render": "butterfly-knife-lore_0.45.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been custom painted with knotwork.",
@@ -663,12 +663,12 @@
     "steam_last_7d": 16,
     "steam_last_30d": 301,
     "steam_last_24h": 3,
-    "steam_history_scraped_at": 1784907224922
+    "steam_history_scraped_at": 1796625732589
   },
   {
     "market_hash_name": "★ Butterfly Knife | Doppler (Factory New) - Phase 3",
-    "marketcap": 460216176,
-    "rank": 180,
+    "marketcap": 458465302,
+    "rank": 185,
     "count": 3066,
     "render": "butterfly-knife-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvxeFmoO1sXRajnRw0tm66lob-KT-JaAJzD5FxELELtRa4lIe2M7mw7wLfjY9DzSj6jXxA6X0-5-wDAqst_bqX0V_xuMbXZA",
@@ -681,13 +681,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
     "liquidity": 53,
-    "steam_history_scraped_at": 1784907213724,
+    "steam_history_scraped_at": 1796625720750,
     "buff_market_id": 4698
   },
   {
     "market_hash_name": "★ Stiletto Knife | Marble Fade (Factory New)",
-    "marketcap": 349608168,
-    "rank": 262,
+    "marketcap": 351766836,
+    "rank": 263,
     "count": 15990,
     "render": "stiletto-knife-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1idwPx0vORWSSi3kCIrujqNjsGgI3mSbgIoA8N3TeICtBC-kYG0Nenl4QPYjIJHmX6qingY5yZut-cHT-N7rRs0KjZk",
@@ -707,13 +707,14 @@
     "steam_last_30d": 1005,
     "steam_last_7d": 108,
     "steam_last_24h": 14,
-    "steam_history_scraped_at": 1784907446553
+    "steam_history_scraped_at": 1796625960057
   },
   {
     "market_hash_name": "AK-47 | Asiimov (Field-Tested)",
-    "marketcap": 707967956,
-    "rank": 92,
+    "marketcap": 711278280,
+    "rank": 93,
     "count": 220688,
+    "steam_history_scraped_at": 1796623463182,
     "render": "ak-47-asiimov_0.38_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIeOaB2qf19F7teVgWiT9x01x623cmd2rcXKQbw4oA8dzReEK5EK6kNO2NOO04FeIjYJCmyr4jzQJsHiu1I77Gg",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhjxszJemkV092lnYmGmOHLPr7Vn35cppQiiOuQpoml3wW18xdkNTjxd9CQdwM_ZlrT-lW_kLzu0560vp-azXJ9-n51Q5-Fea0",
@@ -731,14 +732,14 @@
     "steam_last_90d": 23916,
     "steam_last_30d": 14982,
     "steam_last_7d": 1638,
-    "steam_last_24h": 223,
-    "steam_history_scraped_at": 1784904798096
+    "steam_last_24h": 223
   },
   {
     "market_hash_name": "Desert Eagle | Printstream (Minimal Wear)",
-    "marketcap": 781491755,
-    "rank": 78,
+    "marketcap": 784868988,
+    "rank": 80,
     "count": 225149,
+    "steam_history_scraped_at": 1796623214445,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7OeRbKFsJ8-DHG6e1f1iouRoQha_nBovp3OGmdeqInyVP1V0XsYlRbEI50a5wNyzZr605AyI3t5MmCSohylAuC89_a9cBoMY9UkV",
     "render": "desert-eagle-printstream_0.15_50.avif",
     "trades_1d": null,
@@ -756,13 +757,12 @@
     "vcompmatFile": "/weapons/paints/legacy/cu_deag_printstream.vcompmat",
     "steam_last_90d": 11295,
     "steam_last_7d": 691,
-    "steam_last_24h": 108,
-    "steam_history_scraped_at": 1784904512334
+    "steam_last_24h": 108
   },
   {
     "market_hash_name": "★ Karambit | Fade (Factory New)",
-    "marketcap": 968103865,
-    "rank": 43,
+    "marketcap": 980779274,
+    "rank": 44,
     "count": 7434,
     "render": "karambit-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SD1iWwOpzj-1gSCGn20tztm_UyIn_JHKUbgYlWMcmQ-ZcskSwldS0MOnntAfd3YlMzH35jntXrnE8SOGRGG8",
@@ -782,19 +782,19 @@
     "steam_last_24h": 1,
     "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784906954831
+    "steam_history_scraped_at": 1796625440435
   },
   {
     "market_hash_name": "★ Nomad Knife | Marble Fade (Factory New)",
-    "marketcap": 209766034,
-    "rank": 472,
+    "marketcap": 211803468,
+    "rank": 473,
     "count": 12814,
     "buff_market_id": 33578,
     "market_first_date": 1744092000000,
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This ergonomic tactical hunting lock-blade knife features composite handle inserts and a broad, sturdy blade, useful for cutting and prying apart material. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated in three colors.\\n\\nThe blade is made of many colors, but soon it all looks red",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1U-uaqZ6t_H_GeMWqR0-x6td5vTi22qhEutDWR1NqsdS6Wa1UpC8cjQ7QJ5BHqx9zjZurgsgfZiYgXn3r7hy8b6yo_5OocEf1y7tM7KOE",
-    "steam_history_scraped_at": 1784912378608,
+    "steam_history_scraped_at": 1796630762751,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJf3ObcdTJN_uO3mb-GluX2P77ukGpV7fp9g-7J4cKg3QCx-kY_amimd4DGcVA_Mw3Y_gC-w7vtgpS_7s-fzHtm6CUnsXjYgVXp1n3Y8pC4",
     "liquidity": 60,
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
@@ -805,9 +805,10 @@
   },
   {
     "market_hash_name": "★ Paracord Knife | Slaughter (Factory New)",
-    "marketcap": 59953785,
+    "marketcap": 59867754,
     "rank": 1776,
     "count": 4779,
+    "steam_history_scraped_at": 1796625798057,
     "render": "paracord-knife-slaughter_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y4OCqV6VgH-qWDHWR_uJ_t-l9AXjik0x362yDyIr8eHKUPQQnD5B4F-MKtxjrlNfnMu-04gDY2IlFnH7gznQeNL2G-UI",
     "trades_1d": null,
@@ -825,13 +826,12 @@
     "steam_last_30d": 350,
     "steam_last_7d": 24,
     "steam_last_24h": 4,
-    "steam_last_90d": 451,
-    "steam_history_scraped_at": 1784907286751
+    "steam_last_90d": 451
   },
   {
     "market_hash_name": "★ Butterfly Knife | Lore (Field-Tested)",
-    "marketcap": 554826494,
-    "rank": 142,
+    "marketcap": 555366828,
+    "rank": 147,
     "count": 12007,
     "render": "butterfly-knife-lore_0.38.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been custom painted with knotwork.",
@@ -851,13 +851,14 @@
     "steam_last_90d": 408,
     "steam_last_7d": 47,
     "steam_last_24h": 9,
-    "steam_history_scraped_at": 1784907224529
+    "steam_history_scraped_at": 1796625732251
   },
   {
     "market_hash_name": "AK-47 | Case Hardened (Field-Tested)",
     "marketcap": 391540023,
-    "rank": 228,
+    "rank": 234,
     "count": 24839,
+    "steam_history_scraped_at": 1796623412321,
     "render": "ak-47-case-hardened_0.38_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiNK0P2nZKFpH_2WCm6FzKAl6bVvGS_mxB9342TWnIqsInuROw5zA5siROYIuxS7xIblZbnr5gWLlcsbmhJu5JU4",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhhwszHeDFH6OO7kYSCgvq6Yu-EwzsIuZIj3uiY99WmiwGx_kc9Zjr6JYHBIwM5MFHX-Fi9w-u-1Ij84soNG54bQA",
@@ -875,13 +876,12 @@
     "steam_last_7d": 30,
     "steam_last_24h": 5,
     "liquidity": 63,
-    "steam_last_90d": 430,
-    "steam_history_scraped_at": 1784904740565
+    "steam_last_90d": 430
   },
   {
     "market_hash_name": "★ Specialist Gloves | Marble Fade (Field-Tested)",
-    "marketcap": 237361163,
-    "rank": 410,
+    "marketcap": 235538486,
+    "rank": 419,
     "count": 24302,
     "render": "specialist-gloves-marble-fade_0.38.png",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating.",
@@ -900,12 +900,12 @@
     "steam_last_90d": 1730,
     "steam_last_30d": 1379,
     "steam_last_24h": 21,
-    "steam_history_scraped_at": 1784907554824
+    "steam_history_scraped_at": 1796626144845
   },
   {
     "market_hash_name": "★ Stiletto Knife | Tiger Tooth (Factory New)",
-    "marketcap": 338428799,
-    "rank": 272,
+    "marketcap": 337104920,
+    "rank": 276,
     "count": 16145,
     "render": "stiletto-knife-tiger-tooth_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SAFiEyOlzot5mXSi9khgYvzSCkpu3JyjBawQkXsF0EeEO4Ea_m93iNLjk71PfjtlDxSms3S1M7yhj47wLA71lpPOYHm96Lg",
@@ -925,11 +925,11 @@
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
     "steam_last_90d": 1160,
     "steam_last_24h": 11,
-    "steam_history_scraped_at": 1784907429179
+    "steam_history_scraped_at": 1796625956989
   },
   {
     "market_hash_name": "★ Karambit | Doppler (Factory New) - Phase 3",
-    "marketcap": 903967635,
+    "marketcap": 918790010,
     "rank": 52,
     "count": 9862,
     "render": "karambit-doppler-phase-3_0.07.png",
@@ -943,13 +943,13 @@
     "trades_30d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
-    "steam_history_scraped_at": 1784906982943,
+    "steam_history_scraped_at": 1796625465972,
     "buff_market_id": 6913
   },
   {
     "market_hash_name": "★ Butterfly Knife | Slaughter (Field-Tested)",
-    "marketcap": 193275142,
-    "rank": 523,
+    "marketcap": 191266168,
+    "rank": 540,
     "count": 2121,
     "render": "butterfly-knife-slaughter_0.26.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qv2-t0ouBWQiy3nAgq_TvRw4ytICrDPQRyWJF4Fu8KtRDtxNLhN-7r4w2P2olFySv43S5I6Cp1o7FVpRD7wTk",
@@ -969,13 +969,14 @@
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
     "steam_last_90d": 45,
     "steam_last_30d": 45,
-    "steam_history_scraped_at": 1784907193568
+    "steam_history_scraped_at": 1796625702273
   },
   {
     "market_hash_name": "AK-47 | Bloodsport (Minimal Wear)",
-    "marketcap": 641575143,
+    "marketcap": 652179110,
     "rank": 104,
     "count": 70225,
+    "steam_history_scraped_at": 1796623449575,
     "render": "ak-47-bloodsport_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSIvycAWOD0eFkpN5lRi67gVN15mmDw9egci_EPFAkDMQlTeZe4EXplNa0Yrvr5wbd345GyHioiC4b8G81tFuqg_k_",
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhnwMzJemkV0966m4-PhOf7Ia_ummJW4NE_3rnHpdujjgK28kE5Y2Gid9WWdQ44YVHS-VS9wr--jJG6tJrAzCBh6D5iuyjdE47G3Q",
@@ -993,13 +994,12 @@
     "steam_last_90d": 1716,
     "steam_last_30d": 992,
     "steam_last_7d": 113,
-    "steam_last_24h": 13,
-    "steam_history_scraped_at": 1784904785093
+    "steam_last_24h": 13
   },
   {
     "market_hash_name": "★ M9 Bayonet | Doppler (Factory New) - Phase 1",
-    "marketcap": 634300160,
-    "rank": 108,
+    "marketcap": 638385470,
+    "rank": 109,
     "count": 9704,
     "render": "m9-bayonet-doppler-phase-1_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_up5oPFlSjuMhRUmoDjUpYPwJiPTcA8nCcZ1EOcDu0Lum9CzZO6w4Fbeg4wQxX392ykb6yc4troKAPIm-6fJz1aWPFsIQnE",
@@ -1012,7 +1012,7 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
-    "steam_history_scraped_at": 1784907028055,
+    "steam_history_scraped_at": 1796625506189,
     "buff_market_id": 6884
   },
   {
@@ -1038,12 +1038,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_marked_up.vcompmat",
     "liquidity": 62,
-    "steam_history_scraped_at": 1784906840338
+    "steam_history_scraped_at": 1796625297193
   },
   {
     "market_hash_name": "AWP | Lightning Strike (Factory New)",
-    "marketcap": 772587403,
-    "rank": 79,
+    "marketcap": 801791179,
+    "rank": 75,
     "count": 23233,
     "steam_last_30d": 158,
     "steam_last_7d": 21,
@@ -1063,12 +1063,12 @@
     "vcompmatFile": "/weapons/paints/legacy/am_lightning_awp.vcompmat",
     "liquidity": 58,
     "steam_last_24h": 2,
-    "steam_history_scraped_at": 1784904886470
+    "steam_history_scraped_at": 1796623545703
   },
   {
     "market_hash_name": "★ Butterfly Knife | Crimson Web (Minimal Wear)",
-    "marketcap": 220377656,
-    "rank": 451,
+    "marketcap": 224721121,
+    "rank": 447,
     "count": 2876,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsBn6v1ut0o95lRi67gVN04WmDzNz_cX_CalAiW8FxR7MI4xKxmtPlYe7ksgzeiN5BziT83y4f8G81tOxPsLb-",
     "render": "butterfly-knife-crimson-web_0.15.png",
@@ -1088,12 +1088,12 @@
     "steam_last_7d": 1,
     "steam_last_30d": 27,
     "liquidity": 56,
-    "steam_history_scraped_at": 1784907179474
+    "steam_history_scraped_at": 1796625690155
   },
   {
     "market_hash_name": "★ Specialist Gloves | Marble Fade (Battle-Scarred)",
-    "marketcap": 39375304,
-    "rank": 2596,
+    "marketcap": 39370023,
+    "rank": 2598,
     "count": 5281,
     "render": "specialist-gloves-marble-fade_0.80.png",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating.",
@@ -1112,12 +1112,12 @@
     "steam_last_30d": 452,
     "steam_last_24h": 4,
     "steam_last_90d": 919,
-    "steam_history_scraped_at": 1784907560266
+    "steam_history_scraped_at": 1796626145032
   },
   {
     "market_hash_name": "Desert Eagle | Blaze (Factory New)",
-    "marketcap": 1045256984,
-    "rank": 34,
+    "marketcap": 1053671279,
+    "rank": 36,
     "count": 21912,
     "description": "As expensive as it is powerful, the Desert Eagle is an iconic pistol that is difficult to master but surprisingly accurate at long range. It has been painted by airbrushing transparent paints over a chrome base coat.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7vORbqhsLfWAMWuZxuZi_uI_TX6wxxkjsGXXnImsJ37COlUoWcByEOMOtxa5kdXmNu3htVPZjN1bjXKpkHLRfQU",
@@ -1137,12 +1137,12 @@
     "steam_last_30d": 60,
     "liquidity": 56,
     "steam_last_7d": 4,
-    "steam_history_scraped_at": 1784904461570
+    "steam_history_scraped_at": 1796623176203
   },
   {
     "market_hash_name": "★ Butterfly Knife | Freehand (Factory New)",
-    "marketcap": 309389355,
-    "rank": 299,
+    "marketcap": 314857253,
+    "rank": 300,
     "count": 6164,
     "render": "butterfly-knife-freehand_0.07.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted black and purple, then decorated with a metallic marker.",
@@ -1162,13 +1162,14 @@
     "steam_last_30d": 180,
     "steam_last_7d": 16,
     "steam_last_24h": 2,
-    "steam_history_scraped_at": 1784907243959
+    "steam_history_scraped_at": 1796625727290
   },
   {
     "market_hash_name": "AK-47 | Bloodsport (Field-Tested)",
-    "marketcap": 731963431,
-    "rank": 90,
+    "marketcap": 738487169,
+    "rank": 89,
     "count": 86983,
+    "steam_history_scraped_at": 1796623449723,
     "render": "ak-47-bloodsport_0.38_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSIvycAWOD0eFkpN5kSi26gBBpt2nXntmoeC3GbAEnDJQiROIIs0SxkdDgMOLm7lGN2YgWnyX23HtOvzErvbh31ioYgg",
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhnwMzJemkV0966m4-PhOf7Ia_um25V4dB8xO3Hpdn22lWxqUc9Zmr0J9XBIw89M1GGqFC8ybzvgMLvvJ6azSE1viM8pSGK5KY2J5A",
@@ -1186,13 +1187,12 @@
     "steam_last_90d": 1964,
     "steam_last_30d": 1357,
     "steam_last_7d": 127,
-    "steam_last_24h": 16,
-    "steam_history_scraped_at": 1784904785379
+    "steam_last_24h": 16
   },
   {
     "market_hash_name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
-    "marketcap": 204138383,
-    "rank": 488,
+    "marketcap": 208745173,
+    "rank": 484,
     "count": 3096,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_sport_tech_gradient_bright.vcompmat",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching.",
@@ -1203,9 +1203,10 @@
   },
   {
     "market_hash_name": "AK-47 | Inheritance (Battle-Scarred)",
-    "marketcap": 105598198,
-    "rank": 1022,
+    "marketcap": 105239021,
+    "rank": 1028,
     "count": 44897,
+    "steam_history_scraped_at": 1796623484146,
     "render": "ak-47-inheritance_0.80_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiNQ0OKheqdoLPGaAFiYxO9gqa85HHHnkBghtjvTzt6ucH_FaAcgC5chF-ZYsRm5l4K2Yr_m4w3b2N0X02yg2Ufkpycq",
     "trades_1d": null,
@@ -1220,7 +1221,6 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/community/community_33/ak_porcelain.vcompmat",
     "liquidity": 78,
-    "steam_history_scraped_at": 1784904818993,
     "steam_last_90d": 5465,
     "steam_last_30d": 1879,
     "steam_last_7d": 436,
@@ -1229,7 +1229,7 @@
   {
     "market_hash_name": "★ M9 Bayonet | Marble Fade (Factory New)",
     "marketcap": 649803455,
-    "rank": 103,
+    "rank": 106,
     "count": 12235,
     "steam_last_90d": 254,
     "steam_last_30d": 239,
@@ -1249,12 +1249,12 @@
     "steam_last_24h": 2,
     "liquidity": 59,
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
-    "steam_history_scraped_at": 1784907023272
+    "steam_history_scraped_at": 1796625502921
   },
   {
     "market_hash_name": "★ Talon Knife | Marble Fade (Factory New)",
-    "marketcap": 676363252,
-    "rank": 98,
+    "marketcap": 676608898,
+    "rank": 99,
     "count": 16376,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_uN3ouNlSha1lBkijCqMnoDuHifOOV5kFJMlQecC4RW5x4bkMLvgsgGP2IIXzy_-iysaunlo4bwEBfYh_aLS3A7fcepqAVr8ibw",
     "render": "talon-knife-marble-fade_0.07.png",
@@ -1274,12 +1274,12 @@
     "steam_last_7d": 70,
     "steam_last_24h": 8,
     "liquidity": 67,
-    "steam_history_scraped_at": 1784907461069
+    "steam_history_scraped_at": 1796626007391
   },
   {
     "market_hash_name": "★ Butterfly Knife | Freehand (Field-Tested)",
-    "marketcap": 567608086,
-    "rank": 133,
+    "marketcap": 568985712,
+    "rank": 136,
     "count": 13120,
     "render": "butterfly-knife-freehand_0.38.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted black and purple, then decorated with a metallic marker.",
@@ -1299,12 +1299,12 @@
     "steam_last_24h": 7,
     "steam_last_90d": 595,
     "vcompmatFile": "/weapons/paints/legacy/am_marked_up_90.vcompmat",
-    "steam_history_scraped_at": 1784907219530
+    "steam_history_scraped_at": 1796625730398
   },
   {
     "market_hash_name": "AWP | Desert Hydra (Factory New)",
-    "marketcap": 369776370,
-    "rank": 248,
+    "marketcap": 374245127,
+    "rank": 245,
     "count": 3123,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6x0JOKSMWuZxuZi_uA7Syu2w0Ry4mqGzYypeH3DaAEnCpt0FuAK4RjrkoDgMb7mtFfcit5bjXKpX4RFZcA",
     "render": "awp-desert-hydra_0.07_50.avif",
@@ -1320,12 +1320,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/gs_awp_hydra.vcompmat",
     "liquidity": 81,
-    "steam_history_scraped_at": 1784904929869
+    "steam_history_scraped_at": 1796623586013
   },
   {
     "market_hash_name": "★ Karambit | Tiger Tooth (Factory New)",
-    "marketcap": 751590072,
-    "rank": 87,
+    "marketcap": 755179784,
+    "rank": 84,
     "count": 11966,
     "steam_last_90d": 512,
     "steam_last_24h": 7,
@@ -1345,11 +1345,11 @@
     "liquidity": 65,
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
     "steam_last_30d": 500,
-    "steam_history_scraped_at": 1784906976359
+    "steam_history_scraped_at": 1796625456177
   },
   {
     "market_hash_name": "★ Sport Gloves | Vice (Field-Tested)",
-    "marketcap": 928492814,
+    "marketcap": 940224898,
     "rank": 47,
     "count": 31286,
     "render": "sport-gloves-vice_0.38.png",
@@ -1369,12 +1369,12 @@
     "steam_last_7d": 58,
     "steam_last_24h": 8,
     "liquidity": 76,
-    "steam_history_scraped_at": 1784907510647
+    "steam_history_scraped_at": 1796626067371
   },
   {
     "market_hash_name": "★ Talon Knife | Fade (Factory New)",
-    "marketcap": 469014988,
-    "rank": 174,
+    "marketcap": 468000610,
+    "rank": 178,
     "count": 7925,
     "market_first_date": 1533596400000,
     "render": "talon-knife-fade_0.07.png",
@@ -1394,11 +1394,11 @@
     "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
     "liquidity": 59,
     "steam_last_30d": 169,
-    "steam_history_scraped_at": 1784907440233
+    "steam_history_scraped_at": 1796625979263
   },
   {
     "market_hash_name": "M4A1-S | Hot Rod (Factory New)",
-    "marketcap": 1423430623,
+    "marketcap": 1436825464,
     "rank": 12,
     "count": 11885,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_GdMXWVxdF75OA4XBa_nBovp3PXyt2uJ32QaQciDZUhReUM5hLskdy2Pu_n4wLe2doXm3j-2i5A7X5i_a9cBuWkb97d",
@@ -1419,12 +1419,12 @@
     "steam_last_30d": 2,
     "vcompmatFile": "/weapons/paints/legacy/an_red_m4a1s.vcompmat",
     "steam_last_7d": 1,
-    "steam_history_scraped_at": 1784906431197
+    "steam_history_scraped_at": 1796624955457
   },
   {
     "market_hash_name": "★ Butterfly Knife | Lore (Battle-Scarred)",
-    "marketcap": 179878128,
-    "rank": 577,
+    "marketcap": 180660042,
+    "rank": 578,
     "count": 4739,
     "render": "butterfly-knife-lore_0.99.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been custom painted with knotwork.",
@@ -1444,12 +1444,12 @@
     "steam_last_24h": 4,
     "steam_last_30d": 709,
     "steam_last_7d": 37,
-    "steam_history_scraped_at": 1784907224753
+    "steam_history_scraped_at": 1796625746098
   },
   {
     "market_hash_name": "★ M9 Bayonet | Doppler (Factory New) - Phase 2",
-    "marketcap": 888127485,
-    "rank": 55,
+    "marketcap": 890095256,
+    "rank": 57,
     "count": 10040,
     "render": "m9-bayonet-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_up5oPFlSjuMhRUmoDjXpYPwJiPTcFR0D8Z3F-Nb4xS6x4DjNe2x5A3eiNpMzyr6jCpPvHk95O0GAKpz-fbJz1aWGfxjapk",
@@ -1462,14 +1462,15 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907029729,
+    "steam_history_scraped_at": 1796625506936,
     "buff_market_id": 6884
   },
   {
     "market_hash_name": "★ Bayonet | Tiger Tooth (Factory New)",
-    "marketcap": 255602703,
-    "rank": 383,
+    "marketcap": 247836280,
+    "rank": 399,
     "count": 12308,
+    "steam_history_scraped_at": 1796625273753,
     "render": "bayonet-tiger-tooth_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POgV7BkJ_WBMWiCwOBxtd5lRi67gVMhsGrTntn4ci-ROAYlXMBwE7YL5BaxxIHjY-vq7w3X398RxS78iylK8G81tBow9RWL",
     "trades_1d": null,
@@ -1487,14 +1488,14 @@
     "steam_last_90d": 988,
     "steam_last_30d": 729,
     "steam_last_7d": 76,
-    "steam_last_24h": 12,
-    "steam_history_scraped_at": 1784906824159
+    "steam_last_24h": 12
   },
   {
     "market_hash_name": "★ Sport Gloves | Pandora's Box (Battle-Scarred)",
-    "marketcap": 192425533,
-    "rank": 528,
+    "marketcap": 192404376,
+    "rank": 534,
     "count": 1245,
+    "steam_history_scraped_at": 1796626062892,
     "steam_last_90d": 4,
     "steam_last_30d": 4,
     "render": "sport-gloves-pandoras-box_0.80.png",
@@ -1511,20 +1512,19 @@
     "steam_last_24h": 1,
     "vcompmatFile": "/weapons/paints/legacy/sporty_purple.vcompmat",
     "steam_last_7d": 1,
-    "liquidity": 51,
-    "steam_history_scraped_at": 1784907507232
+    "liquidity": 51
   },
   {
     "market_hash_name": "★ Nomad Knife | Tiger Tooth (Factory New)",
-    "marketcap": 177053530,
-    "rank": 586,
+    "marketcap": 179531278,
+    "rank": 581,
     "count": 13180,
     "buff_market_id": 33512,
     "market_first_date": 1744196400000,
     "texture": "tiger_psd_7dbb6a26.png",
     "description": "This ergonomic tactical hunting lock-blade knife features composite handle inserts and a broad, sturdy blade, useful for cutting and prying apart material. It has been anodized orange and hand-etched in a tiger stripe pattern.\\n\\nLike the tiger it is rare... like the tiger it is deadly...",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1U-uaqZ6t_H_GdMXOZxutkj-57Tie0kCIrujqNjsGsIH-WOlUnCpp3FOAMshe-xNHgZe20slPX2YNFn336iy1L6Stp47oET-N7rXiT8mY0",
-    "steam_history_scraped_at": 1784912375639,
+    "steam_history_scraped_at": 1796630762576,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJf3ObcdTJN_uO3mr-fnvDxIYTehGpf78BOhuDG_Zi73VXg-hc_ZGn7I9eSdAY5Zw7V_QO5l7u5jMS0vM-YzXdkuCcm53-ImQv330_pe6oU-A",
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
     "liquidity": 59,
@@ -1535,28 +1535,29 @@
   },
   {
     "market_hash_name": "★ Survival Knife | Marble Fade (Factory New)",
-    "marketcap": 115137478,
-    "rank": 935,
+    "marketcap": 122026605,
+    "rank": 891,
     "count": 13097,
+    "steam_history_scraped_at": 1796630736313,
     "buff_market_id": 33317,
     "market_first_date": 1744185600000,
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This multi-purpose tactical knife features a serrated edge for ripping through coarse material like bone or fiber, plus a sharp gutting hook. The composite material handle is bolted to the blade with hex nuts. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated in three colors.\\n\\nThe blade is made of many colors, but soon it all looks red",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y7vyne5tsLc-eD3WSzetJtuBtSha_nBovp3OGztqtIH-RbwV1X5Z5QuEPshGwl9TuY-vrsQPd3d0QmSz72nwY5ilo_a9cBrKGUnAZ",
-    "steam_history_scraped_at": 1784912339791,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJf0PLGeC597dGJmYGZlfvxDL3Qkm5u5Mx2gv2P9tig3FXg_UJvNjz3LYGTdwY_aV3Q8wW_yLjphsDq6cnJzCY16ygk5mGdwUJ2qgRsNA",
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
     "liquidity": 60,
     "steam_last_90d": 1553,
-    "steam_last_30d": 382,
     "steam_last_7d": 98,
-    "steam_last_24h": 22
+    "steam_last_24h": 22,
+    "steam_last_30d": 382
   },
   {
     "market_hash_name": "★ Skeleton Knife | Fade (Factory New)",
-    "marketcap": 465144907,
-    "rank": 175,
+    "marketcap": 466871693,
+    "rank": 180,
     "count": 12791,
+    "steam_history_scraped_at": 1796626015230,
     "render": "skeleton-knife-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SD1iWwOpzj-1gSCGn20kjt2-En9mpcCmQag8hXsciQeJYthW9kILkMLji4g3Ygo8Uznj6jX9XrnE8raC5r1M",
     "trades_30d": null,
@@ -1574,13 +1575,12 @@
     "steam_last_7d": 40,
     "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
     "steam_last_24h": 5,
-    "steam_last_90d": 316,
-    "steam_history_scraped_at": 1784907465400
+    "steam_last_90d": 316
   },
   {
     "market_hash_name": "★ Specialist Gloves | Fade (Field-Tested)",
-    "marketcap": 385089563,
-    "rank": 237,
+    "marketcap": 393836038,
+    "rank": 230,
     "count": 30582,
     "render": "specialist-gloves-fade_0.38.png",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating. These multicolored gloves have metallic accents.",
@@ -1599,12 +1599,12 @@
     "steam_last_90d": 1626,
     "steam_last_24h": 20,
     "steam_last_30d": 1287,
-    "steam_history_scraped_at": 1784907553582
+    "steam_history_scraped_at": 1796626143108
   },
   {
     "market_hash_name": "★ Butterfly Knife | Freehand (Minimal Wear)",
-    "marketcap": 366983075,
-    "rank": 250,
+    "marketcap": 369745537,
+    "rank": 248,
     "count": 8007,
     "render": "butterfly-knife-freehand_0.15.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD2qvzO9ku-RtcDyjqkR3jDGMnYftbyqSZlcgCMd5RLEItBe9koXhZbzi4AyK34tNmXn4i3hO6SxttuoBAKI7uvqA0_B7rlE",
@@ -1624,12 +1624,12 @@
     "steam_last_30d": 236,
     "steam_last_7d": 27,
     "steam_last_24h": 2,
-    "steam_history_scraped_at": 1784907222846
+    "steam_history_scraped_at": 1796625727857
   },
   {
     "market_hash_name": "AWP | Medusa (Well-Worn)",
     "marketcap": 150372354,
-    "rank": 712,
+    "rank": 717,
     "count": 776,
     "render": "awp-medusa_0.45_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk4veqfbdsH_GEHlidxOp_pewnTXDnw0txtmnWzNaud3yVagAnDcdyTbVbtxC5xIG0MLnr5gSKiYxCyDK-0H2qCF8g5Q",
@@ -1647,13 +1647,14 @@
     "trades_90d": null,
     "vcompmatFile": "/weapons/paints/legacy/cu_medusa_awp.vcompmat",
     "liquidity": 48,
-    "steam_history_scraped_at": 1784904909339
+    "steam_history_scraped_at": 1796623564795
   },
   {
     "market_hash_name": "★ Falchion Knife | Gamma Doppler (Factory New) - Phase 3",
-    "marketcap": 104685406,
-    "rank": 1031,
+    "marketcap": 104586634,
+    "rank": 1039,
     "count": 6585,
+    "steam_history_scraped_at": 1796625608626,
     "render": "falchion-knife-gamma-doppler-phase-3_0.07.png",
     "description": "A modern homage to a falchion sword, this clip point blade has a curved edge. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-SA1iXwON7sd5tQDmjmRg1jC2Nm5z8chTLN1F4Tox2EecPuha9m4bhZuLhtQTZid4UxCT8h39PvCo54egAVqF2-PaF3QGSL_RjtnjgxS7B",
@@ -1665,13 +1666,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase3.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907117387,
     "buff_market_id": 19991
   },
   {
     "market_hash_name": "★ Stiletto Knife | Doppler (Factory New) - Phase 2",
     "marketcap": 144003168,
-    "rank": 744,
+    "rank": 749,
     "count": 3249,
     "render": "stiletto-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1iUzv5mvOR7cDm7lA4i4QKJk4jxNWWRblMkAsRwELJf4RK8kNDlZbuxtFDX3o5EyC_7h3sb6XxrsO0GAvEh5OSJ2JbXapRd",
@@ -1684,13 +1684,13 @@
     "description": "Historically a focal point of contention and even regulation, this Italian-style stiletto switchblade knife features a spring-loaded blade that can be deployed almost instantly with the push of a release catch. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "liquidity": 54,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
-    "steam_history_scraped_at": 1784907433171,
+    "steam_history_scraped_at": 1796625964710,
     "buff_market_id": 10001
   },
   {
     "market_hash_name": "★ Butterfly Knife | Lore (Minimal Wear)",
-    "marketcap": 405544489,
-    "rank": 214,
+    "marketcap": 405593067,
+    "rank": 217,
     "count": 6072,
     "render": "butterfly-knife-lore_0.15.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been custom painted with knotwork.",
@@ -1706,7 +1706,7 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/cu_butterfly_lore.vcompmat",
     "liquidity": 58,
-    "steam_history_scraped_at": 1784907224353,
+    "steam_history_scraped_at": 1796625731922,
     "steam_last_7d": 8,
     "steam_last_24h": 1,
     "steam_last_90d": 117,
@@ -1714,8 +1714,8 @@
   },
   {
     "market_hash_name": "Sir Bloody Darryl Royale | The Professionals",
-    "marketcap": 13919488,
-    "rank": 5491,
+    "marketcap": 13914545,
+    "rank": 5481,
     "count": 4943,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oYby8iRe_OGnZ6psLM-FD3WWkqAg6ec5THznk05-4jvXntz7JHjBOwYkDZAhQrZfskXuw9HiN-m3tAfclcsbmmRuIYiQ",
     "buff_market_id": 15377,
@@ -1731,15 +1731,15 @@
   },
   {
     "market_hash_name": "★ Skeleton Knife | Marble Fade (Factory New)",
-    "marketcap": 356268408,
-    "rank": 255,
+    "marketcap": 359852041,
+    "rank": 254,
     "count": 13175,
     "buff_market_id": 33580,
     "texture": "smoke2_psd_cdf5ba83.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1idwPx0vORWSSi3kCIrujqNjsGtdy-SbFUhApd1QbZbsUa7l9LmMurktgza3tgQxC38iS0Y6Hlo4rsKT-N7rTdSaj39",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated in three colors.\\n\\nThe blade is made of many colors, but soon it all looks red",
     "market_first_date": 1744387200000,
-    "steam_history_scraped_at": 1784912377357,
+    "steam_history_scraped_at": 1796630743408,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfwPjNfThW49KJlY20mvbmMbfUqW1Q7MBOhuDG_Zi73AKw_kE_YmH2IYLEIwVoYl3W-1S-x7_mgcPv6ZTIy3Vk6yZ05n6Jlwv330_oqr3y4w",
     "liquidity": 59,
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
@@ -1751,7 +1751,7 @@
   {
     "market_hash_name": "M4A1-S | Fade (Minimal Wear)",
     "marketcap": 35986397,
-    "rank": 2791,
+    "rank": 2794,
     "count": 2177,
     "trades_7d": null,
     "buff_market_id": 30616,
@@ -1766,7 +1766,7 @@
     "trades_180d": null,
     "liquidity": 52,
     "vcompmatFile": "/weapons/paints/set_realism_camo/aa_fade_m4a1s.vcompmat",
-    "steam_history_scraped_at": 1784909170096,
+    "steam_history_scraped_at": 1796629562382,
     "steam_last_24h": 1,
     "steam_last_90d": 117,
     "steam_last_30d": 21,
@@ -1774,8 +1774,8 @@
   },
   {
     "market_hash_name": "★ Karambit | Doppler (Factory New) - Phase 4",
-    "marketcap": 1020675251,
-    "rank": 36,
+    "marketcap": 1020825105,
+    "rank": 37,
     "count": 9990,
     "render": "karambit-doppler-phase-4_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iUzv5mvOR7cDm7lA4i5wKJk4jxNWXCaQQnA5B5Q-8O4xnpltazNri37gGPgtlDzin7iXhN6y44tb0GUaYg5OSJ2A0QBM1-",
@@ -1784,19 +1784,19 @@
     "description": "With its curved blade mimicking a tiger's claw, the karambit was developed as part of the southeast Asian martial discipline of silat. The knife is typically used with a reverse grip, with the finger ring on the index finger. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
-    "steam_history_scraped_at": 1784906985251,
+    "steam_history_scraped_at": 1796625464627,
     "buff_market_id": 6913
   },
   {
     "market_hash_name": "AWP | Printstream (Well-Worn)",
-    "marketcap": 244274530,
-    "rank": 401,
+    "marketcap": 244896886,
+    "rank": 403,
     "count": 77794,
+    "steam_history_scraped_at": 1796630639277,
     "buff_market_id": 33196,
     "description": "High risk and high reward, the infamous AWP is recognizable by its signature report and one-shot, one-kill policy. It has been custom painted with a stark black and white design and finished with pearlescent highlights.\\n\\nWHITE_1; BLACK_1; PEARLESCENT_1; BOLTACTION_1;",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_DVL0OK8Yap5M-SBC2ad_uNztOh8QmexzUt1tj7UnN-vc3KWbw8nCpJzRrJY5xa8xNHuZOLr51bYjtkXyyj5kGoXuQMtNgKM",
     "texture": "default_ao_tga_e5dd0c66.png",
-    "steam_history_scraped_at": 1784912226222,
     "market_first_date": 1744099200000,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot621FAZ3w8zYYzRM-M-ihoWKmsj5Nr_Yg2Yf6p0n2OzCpIql3gbt-kJlZGnzJ4XAIFM4ZQ7V8wK2yO68g5Pu7pvNzmwj5HeziYMobA",
     "liquidity": 78,
@@ -1808,8 +1808,8 @@
   },
   {
     "market_hash_name": "★ Flip Knife | Doppler (Factory New) - Phase 3",
-    "marketcap": 232016104,
-    "rank": 421,
+    "marketcap": 231726603,
+    "rank": 423,
     "count": 9650,
     "render": "flip-knife-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH_ScHnecxPxJoOloXCzgqhEutDWR1N79dy2RbgUhCZZ4Q-ALukS4m9PlNbi25wLfjo5GnyT7jSNJ7Cc4suYcEf1yV0vEDxY",
@@ -1822,14 +1822,15 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
-    "steam_history_scraped_at": 1784906891539,
+    "steam_history_scraped_at": 1796625358681,
     "buff_market_id": 5953
   },
   {
     "market_hash_name": "★ Ursus Knife | Doppler (Factory New) - Phase 2",
     "marketcap": 62716801,
-    "rank": 1711,
+    "rank": 1715,
     "count": 3243,
+    "steam_history_scraped_at": 1796625861028,
     "render": "ursus-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1O_eG7e5tsLc-XAXeAzetkj_FhTjq2xyIrujqNjsH6dHORbFMiW5QlQ7EMtEK-m9fjZurh5QGMjdgXm3j43y1OuCY_57tUT-N7rRKbF8ni",
     "trades_30d": null,
@@ -1841,13 +1842,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 54,
-    "steam_history_scraped_at": 1784907346927,
     "buff_market_id": 5481
   },
   {
     "market_hash_name": "★ Sport Gloves | Ultra Violent (Well-Worn)",
-    "marketcap": 28317385,
-    "rank": 3395,
+    "marketcap": 29053060,
+    "rank": 3317,
     "count": 489,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_sport_tech_gradient_bright.vcompmat",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching.",
@@ -1858,8 +1858,8 @@
   },
   {
     "market_hash_name": "★ Huntsman Knife | Lore (Field-Tested)",
-    "marketcap": 101093780,
-    "rank": 1087,
+    "marketcap": 102295180,
+    "rank": 1070,
     "count": 16019,
     "render": "huntsman-knife-lore_0.38.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1P7vG6YadsLM-QG1iY1OBio-xoQRa_mg8ijDCAnobsLGWTPA8iWJUjQbMP5hi4k9fgMuLl5FDbgt5HxSSs3S5JvS1o4-lTVPAs5OSJ2GZD4EWV",
@@ -1879,12 +1879,12 @@
     "steam_last_90d": 2335,
     "steam_last_30d": 2033,
     "steam_last_7d": 319,
-    "steam_history_scraped_at": 1784907079618
+    "steam_history_scraped_at": 1796625564379
   },
   {
     "market_hash_name": "M4A1-S | Printstream (Minimal Wear)",
     "marketcap": 683140628,
-    "rank": 97,
+    "rank": 98,
     "count": 37324,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9lj_F7Rienhgk1tjyIpYPwJiPTcAAoCpsiEO5ZsUbpm9C2Zuni4VHW3o5EzSX62HxP7Sg96-hWVqYi_6TJz1aW0nxrkGs",
     "render": "m4a1-s-printstream_0.15.png",
@@ -1904,13 +1904,14 @@
     "vcompmatFile": "/weapons/paints/legacy/cu_m4a1s_printstream.vcompmat",
     "steam_last_30d": 355,
     "steam_last_7d": 33,
-    "steam_history_scraped_at": 1784906455503
+    "steam_history_scraped_at": 1796624989775
   },
   {
     "market_hash_name": "★ Falchion Knife | Slaughter (Factory New)",
     "marketcap": 60641984,
-    "rank": 1762,
+    "rank": 1757,
     "count": 3475,
+    "steam_history_scraped_at": 1796625583643,
     "render": "falchion-knife-slaughter_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-SA1iKxOxksd5lRi67gVMhsWvXnIurc36UP1RzWJB4QbYCsBC-xoC0N-3gtVHY2N8XmCT_2isb8G81tLxG9DyC",
     "trades_1d": null,
@@ -1928,13 +1929,12 @@
     "steam_last_30d": 350,
     "steam_last_7d": 7,
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
-    "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907096220
+    "steam_last_24h": 1
   },
   {
     "market_hash_name": "★ Skeleton Knife | Slaughter (Factory New)",
     "marketcap": 142313291,
-    "rank": 751,
+    "rank": 758,
     "count": 4738,
     "render": "skeleton-knife-slaughter_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1iKxOxksd5lRi67gVMh62_RzdygJHORZlAlDpZwQOYM4Ri5k4HhNezg4wOLg49Nyy772y9J8G81tBUopZdW",
@@ -1954,11 +1954,11 @@
     "steam_last_7d": 21,
     "steam_last_24h": 4,
     "liquidity": 59,
-    "steam_history_scraped_at": 1784907470212
+    "steam_history_scraped_at": 1796626019552
   },
   {
     "market_hash_name": "★ Karambit | Doppler (Factory New) - Phase 2",
-    "marketcap": 1313230892,
+    "marketcap": 1328318687,
     "rank": 15,
     "count": 10045,
     "trades_90d": null,
@@ -1972,12 +1972,12 @@
     "trades_180d": null,
     "liquidity": 55,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
-    "steam_history_scraped_at": 1784906982487,
+    "steam_history_scraped_at": 1796625463569,
     "buff_market_id": 6913
   },
   {
     "market_hash_name": "★ Karambit | Slaughter (Factory New)",
-    "marketcap": 225802998,
+    "marketcap": 226625981,
     "rank": 439,
     "count": 2752,
     "render": "karambit-slaughter_0.07.png",
@@ -1998,21 +1998,21 @@
     "steam_last_90d": 34,
     "steam_last_7d": 1,
     "liquidity": 56,
-    "steam_history_scraped_at": 1784906964550
+    "steam_history_scraped_at": 1796625446874
   },
   {
     "market_hash_name": "★ Survival Knife | Tiger Tooth (Factory New)",
     "marketcap": 102205420,
-    "rank": 1069,
+    "rank": 1072,
     "count": 13232,
     "steam_last_24h": 15,
+    "steam_history_scraped_at": 1796630736180,
     "buff_market_id": 33556,
     "market_first_date": 1744110000000,
     "texture": "tiger_psd_7dbb6a26.png",
     "description": "This multi-purpose tactical knife features a serrated edge for ripping through coarse material like bone or fiber, plus a sharp gutting hook. The composite material handle is bolted to the blade with hex nuts. It has been anodized orange and hand-etched in a tiger stripe pattern.\\n\\nLike the tiger it is rare... like the tiger it is deadly...",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y7vyne5tsLs-HB2CV09F5ouBnSCyMmRQguynLy42tdSnBOFcgC8EjF-ECtBi6x9fuY-3n4w2P2YsWyiX42iMd7Clp4vFCD_R6ZwboAg",
     "liquidity": 63,
-    "steam_history_scraped_at": 1784912340848,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJf0PLGeC597dKJgImMkuXLPKnQmGxU18l4jeHVu9333AC2rRU9Y2igd9STegA2Yw3T8wW5xOrn1MS875rAzyZq7iIk537D30vgTiVyA-8",
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
     "steam_last_90d": 1255,
@@ -2021,8 +2021,8 @@
   },
   {
     "market_hash_name": "★ Flip Knife | Tiger Tooth (Factory New)",
-    "marketcap": 189356553,
-    "rank": 542,
+    "marketcap": 189441450,
+    "rank": 552,
     "count": 12128,
     "render": "flip-knife-tiger-tooth_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VjH-SaCWKC_uFkse9uSha_nBovp3OBztqpI3yTbAIgDZslQbFbtUbuw9y2Y7y37gDcjooQxH__h39B5yxt_a9cBoXwL4KP",
@@ -2042,12 +2042,12 @@
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
     "liquidity": 64,
     "steam_last_30d": 709,
-    "steam_history_scraped_at": 1784906884391
+    "steam_history_scraped_at": 1796625352019
   },
   {
     "market_hash_name": "★ Talon Knife | Ultraviolet (Field-Tested)",
-    "marketcap": 204676234,
-    "rank": 485,
+    "marketcap": 210410160,
+    "rank": 478,
     "count": 10388,
     "market_first_date": 1552780800000,
     "render": "talon-knife-ultraviolet_0.38.png",
@@ -2066,12 +2066,12 @@
     "liquidity": 76,
     "steam_last_90d": 1654,
     "steam_last_7d": 93,
-    "steam_history_scraped_at": 1784907450002
+    "steam_history_scraped_at": 1796625992899
   },
   {
     "market_hash_name": "★ Talon Knife | Doppler (Factory New) - Phase 3",
     "marketcap": 201835417,
-    "rank": 491,
+    "rank": 496,
     "count": 3360,
     "render": "talon-knife-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_up5oPFlSjuMhRUmoDjWpZjwJSTQAVp5Xco0W-8M4RG7wdPhYrvm4FPZio1Ezi323HhN6ytp47tRWKcsrqCBigzDOLUjoc5UMQO3baE",
@@ -2084,13 +2084,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3_widow.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784907459948,
+    "steam_history_scraped_at": 1796626005118,
     "buff_market_id": 5460
   },
   {
     "market_hash_name": "★ Butterfly Knife | Autotronic (Minimal Wear)",
-    "marketcap": 470067005,
-    "rank": 173,
+    "marketcap": 469487696,
+    "rank": 176,
     "count": 6509,
     "render": "butterfly-knife-autotronic_0.15.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been anodized red and uses steel mesh to lighten the weight.",
@@ -2110,12 +2110,12 @@
     "steam_last_24h": 1,
     "steam_last_90d": 86,
     "steam_last_30d": 81,
-    "steam_history_scraped_at": 1784907226902
+    "steam_history_scraped_at": 1796625735305
   },
   {
     "market_hash_name": "★ Falchion Knife | Doppler (Factory New) - Phase 2",
     "marketcap": 89536664,
-    "rank": 1239,
+    "rank": 1243,
     "count": 3051,
     "render": "falchion-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-SA1iUzv5mvOR7cDm7lA4i4QKJk4jxNWXBaAEnX5R0ELJb5EK5moa1MOyw7gSNj4tBnyT4hi4d5idr4O4GA6px5OSJ2IVStUtw",
@@ -2128,14 +2128,15 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
-    "steam_history_scraped_at": 1784907113944,
+    "steam_history_scraped_at": 1796625605595,
     "buff_market_id": 4716
   },
   {
     "market_hash_name": "AK-47 | Inheritance (Field-Tested)",
     "marketcap": 703774723,
-    "rank": 93,
+    "rank": 94,
     "count": 253887,
+    "steam_history_scraped_at": 1796623485559,
     "steam_last_30d": 4811,
     "steam_last_7d": 1006,
     "steam_last_24h": 119,
@@ -2153,13 +2154,12 @@
     "trades_180d": null,
     "liquidity": 98,
     "vcompmatFile": "/weapons/paints/community/community_33/ak_porcelain.vcompmat",
-    "steam_history_scraped_at": 1784904819537,
     "steam_last_90d": 16150
   },
   {
     "market_hash_name": "★ Sport Gloves | Amphibious (Field-Tested)",
-    "marketcap": 674921536,
-    "rank": 99,
+    "marketcap": 672629937,
+    "rank": 100,
     "count": 30555,
     "render": "sport-gloves-amphibious_0.38.png",
     "trades_7d": null,
@@ -2178,13 +2178,14 @@
     "steam_last_90d": 1120,
     "steam_last_7d": 90,
     "steam_last_24h": 8,
-    "steam_history_scraped_at": 1784907508465
+    "steam_history_scraped_at": 1796626064635
   },
   {
     "market_hash_name": "★ Sport Gloves | Omega (Well-Worn)",
     "marketcap": 50477961,
-    "rank": 2071,
+    "rank": 2078,
     "count": 4266,
+    "steam_history_scraped_at": 1796626067883,
     "render": "sport-gloves-omega_0.45.png",
     "trades_1d": null,
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. These synthetic black gloves have strong yellow accents.",
@@ -2201,13 +2202,12 @@
     "steam_last_90d": 474,
     "steam_last_30d": 368,
     "steam_last_7d": 26,
-    "steam_last_24h": 7,
-    "steam_history_scraped_at": 1784907510362
+    "steam_last_24h": 7
   },
   {
     "market_hash_name": "★ Ursus Knife | Marble Fade (Factory New)",
-    "marketcap": 185371634,
-    "rank": 560,
+    "marketcap": 184892885,
+    "rank": 571,
     "count": 15958,
     "steam_last_90d": 1405,
     "render": "ursus-knife-marble-fade_0.07.png",
@@ -2227,12 +2227,12 @@
     "steam_last_7d": 106,
     "steam_last_24h": 13,
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
-    "steam_history_scraped_at": 1784907341431
+    "steam_history_scraped_at": 1796625857978
   },
   {
     "market_hash_name": "★ Bayonet | Doppler (Factory New) - Phase 3",
     "marketcap": 282049667,
-    "rank": 335,
+    "rank": 340,
     "count": 9778,
     "render": "bayonet-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV6BiMOCfC3Wv0eZ3o-Q6cCW6khUz_T_TydyheXmVZwYoXpR5R-YIsRe6lIazP-7h4Qzbj4hEzSyq3HgY7ix1o7FVS1Hc8lA",
@@ -2245,13 +2245,13 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
-    "steam_history_scraped_at": 1784906837361,
+    "steam_history_scraped_at": 1796625281802,
     "buff_market_id": 16339
   },
   {
     "market_hash_name": "★ Specialist Gloves | Mogul (Field-Tested)",
-    "marketcap": 179435080,
-    "rank": 578,
+    "marketcap": 177907473,
+    "rank": 586,
     "count": 29377,
     "render": "specialist-gloves-mogul_0.38.png",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating. These wintery gloves would be at home on the ski hill.",
@@ -2270,13 +2270,14 @@
     "steam_last_30d": 1726,
     "steam_last_7d": 182,
     "steam_last_24h": 28,
-    "steam_history_scraped_at": 1784907553983
+    "steam_history_scraped_at": 1796626144128
   },
   {
     "market_hash_name": "★ Butterfly Knife | Bright Water (Field-Tested)",
-    "marketcap": 534930135,
-    "rank": 149,
+    "marketcap": 534612972,
+    "rank": 151,
     "count": 13790,
+    "steam_history_scraped_at": 1796625726174,
     "render": "butterfly-knife-bright-water_0.37.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsBn6vzu1zse9WRCe6kxgY6m26l4r9KD7KcAUhWJVzRLUDuxCxlYWxYbuztQWP2YpGyy36iX9A6Sdq4e8EU6Uh-a3Jz1aW33v8Fac",
     "trades_90d": null,
@@ -2294,18 +2295,17 @@
     "vcompmatFile": "/weapons/paints/legacy/hy_ocean_knife_90.vcompmat",
     "steam_last_30d": 551,
     "liquidity": 63,
-    "steam_last_24h": 5,
-    "steam_history_scraped_at": 1784907217614
+    "steam_last_24h": 5
   },
   {
     "market_hash_name": "★ Skeleton Knife | Doppler (Factory New) - Phase 1",
     "marketcap": 123377225,
-    "rank": 874,
+    "rank": 881,
     "count": 2852,
+    "steam_history_scraped_at": 1796630747782,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1iUzv5mvOR7cDm7lA4i4gKJk4jxNWWRbwR0XpokQuJYthW6kdXmZu_h5wHZ2YMRmC6s3X9IuH5i5r0LVasj5OSJ2E5r5oFO",
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
-    "steam_history_scraped_at": 1784912356589,
     "liquidity": 55,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
     "buff_market_id": 33284
@@ -2313,13 +2313,13 @@
   {
     "market_hash_name": "AWP | Printstream (Field-Tested)",
     "marketcap": 861534487,
-    "rank": 61,
+    "rank": 62,
     "count": 243992,
+    "steam_history_scraped_at": 1796630639002,
     "buff_market_id": 33242,
     "description": "High risk and high reward, the infamous AWP is recognizable by its signature report and one-shot, one-kill policy. It has been custom painted with a stark black and white design and finished with pearlescent highlights.\\n\\nWHITE_1; BLACK_1; PEARLESCENT_1; BOLTACTION_1;",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_DVL0OK8Yap5M-SBC2ad_uNztOh8QmexzUt1tj7UnN-vc3KWbw8nCpJzRrJY5xa8xNHuZOLr51bYjtkXyyj5kGoXuQMtNgKM",
     "texture": "default_ao_tga_e5dd0c66.png",
-    "steam_history_scraped_at": 1784912225851,
     "market_first_date": 1744099200000,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot621FAZ3w8zYYzRM-M-ihoWKmsj5Nr_Yg2Yf6p0n2OzCpIql3gbt-kJlZGnzJ4XAIFM4ZQ7V8wK2yO68g5Pu7pvNzmwj5HeziYMobA",
     "vcompmatFile": "/weapons/paints/community/community_35/awp_printstream.vcompmat",
@@ -2331,9 +2331,10 @@
   },
   {
     "market_hash_name": "AK-47 | Gold Arabesque (Field-Tested)",
-    "marketcap": 146018464,
-    "rank": 734,
+    "marketcap": 144770997,
+    "rank": 744,
     "count": 1661,
+    "steam_history_scraped_at": 1796623467220,
     "render": "ak-47-gold-arabesque_0.35_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSJ_-fCliR0-90tfJ4WiyMmBgjuiiI1Nn4cXjEbwMlDsR4RrVfsRK4wdPgPrjh4wKNg49Cyn__2iNI6ihi5O8cEf1yNgAZ7yU",
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhnwMzJemkV09u5mIS0luX1Mb7Ch35U18h0juDU-LP5iUazrl1uZT2hcYGTe1BvaF2G-FXsweq-15S9tJSYy3E17yMjsymLnRa_g0tJcKUx0mqyJN5P",
@@ -2351,26 +2352,25 @@
     "steam_last_30d": 1,
     "steam_last_24h": 1,
     "vcompmatFile": "/weapons/paints/legacy/gs_ak47_gold_arabesque.vcompmat",
-    "liquidity": 48,
-    "steam_history_scraped_at": 1784904803491
+    "liquidity": 48
   },
   {
     "market_hash_name": "★ Skeleton Knife | Doppler (Factory New) - Phase 3",
     "marketcap": 130472402,
-    "rank": 821,
+    "rank": 831,
     "count": 2904,
+    "steam_history_scraped_at": 1796630746943,
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "image": "https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfwPjNfThW49KJlY20k_jkI7fUhFRB4MRij7r--YXygED6_hFkNm77coWTegJoY1-E_APtlLzr08Dq7snKz3ti7iV04yvbmkS10wYMMLIrHiDHVw",
-    "steam_history_scraped_at": 1784912357931,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
     "buff_market_id": 33284
   },
   {
     "market_hash_name": "★ Flip Knife | Marble Fade (Factory New)",
-    "marketcap": 227072692,
-    "rank": 436,
+    "marketcap": 225181944,
+    "rank": 445,
     "count": 12198,
     "render": "flip-knife-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH_2SHGWcxNFwseVscCW6khUz_WqBnt2qIyrBPwMoCcN1R7YCtRa7kofhY7nk4gzajNhEzyT43HhK6CZ1o7FVaZCrJoQ",
@@ -2390,12 +2390,12 @@
     "steam_last_24h": 5,
     "liquidity": 64,
     "steam_last_30d": 567,
-    "steam_history_scraped_at": 1784906886251
+    "steam_history_scraped_at": 1796625354922
   },
   {
     "market_hash_name": "★ Flip Knife | Doppler (Factory New) - Phase 4",
-    "marketcap": 237214236,
-    "rank": 411,
+    "marketcap": 243143852,
+    "rank": 404,
     "count": 9866,
     "render": "flip-knife-doppler-phase-4_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH_ScHnecxPxJoOloXCznqhEutDWR1IuudniQZgMiApAlFLJftRjqkYfuNOKx4lfejtoUzCSvjH5PvSo56rwcEf1y_87DeTE",
@@ -2408,13 +2408,13 @@
     "description": "Flip knives sport a Persian-style back-swept blade with an acute point. While the point itself may be fragile, the overall design of the flip knife's design is surprisingly durable. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "liquidity": 53,
-    "steam_history_scraped_at": 1784906895547,
+    "steam_history_scraped_at": 1796625359119,
     "buff_market_id": 5953
   },
   {
     "market_hash_name": "★ M9 Bayonet | Slaughter (Field-Tested)",
-    "marketcap": 44545732,
-    "rank": 2318,
+    "marketcap": 44523646,
+    "rank": 2324,
     "count": 960,
     "steam_last_24h": 1,
     "steam_last_90d": 51,
@@ -2434,25 +2434,25 @@
     "trades_180d": null,
     "liquidity": 55,
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
-    "steam_history_scraped_at": 1784907010504
+    "steam_history_scraped_at": 1796625492618
   },
   {
     "market_hash_name": "★ Skeleton Knife | Doppler (Factory New) - Phase 4",
-    "marketcap": 135068062,
-    "rank": 798,
+    "marketcap": 138553278,
+    "rank": 784,
     "count": 2900,
+    "steam_history_scraped_at": 1796630747302,
     "texture": "smoke2_psd_cdf5ba83.png",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1iUzv5mvOR7cDm7lA4i5wKJk4jxNWWSbQ8iDsMkQ7QLtUO7kNXmZLy24wLZjYwQyy6v2y5Nvy9t67oCVKN05OSJ2CIEz_WG",
-    "steam_history_scraped_at": 1784912358605,
     "liquidity": 55,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "buff_market_id": 33284
   },
   {
     "market_hash_name": "★ Butterfly Knife | Case Hardened (Field-Tested)",
-    "marketcap": 351608379,
-    "rank": 261,
+    "marketcap": 354902087,
+    "rank": 259,
     "count": 6654,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD3avzud6teVWQiy3nAgq_TvWmNiseXyfbQ4pCcElF7ZbsRe6kIXmN7ixsQfYiIpHm337inlB6il1o7FVbEGRqH0",
     "render": "butterfly-knife-case-hardened_0.38.png",
@@ -2472,13 +2472,14 @@
     "steam_last_7d": 13,
     "steam_last_24h": 2,
     "steam_last_90d": 180,
-    "steam_history_scraped_at": 1784907191748
+    "steam_history_scraped_at": 1796625700800
   },
   {
     "market_hash_name": "★ Flip Knife | Doppler (Factory New) - Ruby",
     "marketcap": 122553865,
-    "rank": 880,
+    "rank": 888,
     "count": 1117,
+    "steam_history_scraped_at": 1796625355195,
     "render": "flip-knife-doppler-ruby_0.05.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH-KGDH6vzO9ksu1sRjO2kSIrujqNjsGhcinBZ1dzD5AlE7Nb4ES4wdTvMem37gDb2IlMmXj43HxK6yxt4L0FT-N7rWpcwuJP",
     "trades_1d": null,
@@ -2490,13 +2491,12 @@
     "description": "Flip knives sport a Persian-style back-swept blade with an acute point. While the point itself may be fragile, the overall design of the flip knife's design is surprisingly durable. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "vcompmatFile": "/weapons/paints/legacy/am_ruby_marbleized.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784906887205,
     "buff_market_id": 5953
   },
   {
     "market_hash_name": "★ Karambit | Slaughter (Minimal Wear)",
     "marketcap": 249125916,
-    "rank": 395,
+    "rank": 396,
     "count": 3684,
     "render": "karambit-slaughter_0.14.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iKxOxksd5lRi67gVNx5GzQztqrdH-ea1AjApImFuEJ5EO5wYHmP-2w7gGLgowTz3r5jCwY8G81tFw9kDjw",
@@ -2516,12 +2516,12 @@
     "steam_last_7d": 1,
     "steam_last_90d": 74,
     "steam_last_30d": 72,
-    "steam_history_scraped_at": 1784906964186
+    "steam_history_scraped_at": 1796625446067
   },
   {
     "market_hash_name": "★ Hand Wraps | Cobalt Skulls (Field-Tested)",
-    "marketcap": 444451910,
-    "rank": 188,
+    "marketcap": 447559752,
+    "rank": 192,
     "count": 30469,
     "render": "hand-wraps-cobalt-skulls_0.38.png",
     "description": "Preferred by hand-to-hand fighters, these wraps protect the knuckles and stabilize the wrist when punching. These blue bias-tape handwraps are printed with skull motifs.",
@@ -2540,12 +2540,12 @@
     "steam_last_30d": 1180,
     "steam_last_7d": 94,
     "steam_last_24h": 11,
-    "steam_history_scraped_at": 1784907527033
+    "steam_history_scraped_at": 1796626132333
   },
   {
     "market_hash_name": "★ Falchion Knife | Autotronic (Battle-Scarred)",
-    "marketcap": 25454976,
-    "rank": 3678,
+    "marketcap": 26819565,
+    "rank": 3545,
     "count": 3718,
     "steam_last_7d": 52,
     "render": "falchion-knife-autotronic_0.85.png",
@@ -2565,12 +2565,12 @@
     "steam_last_30d": 485,
     "vcompmatFile": "/weapons/paints/legacy/gs_falchion_autotronic.vcompmat",
     "liquidity": 61,
-    "steam_history_scraped_at": 1784907131711
+    "steam_history_scraped_at": 1796625659563
   },
   {
     "market_hash_name": "★ Butterfly Knife | Autotronic (Field-Tested)",
-    "marketcap": 998964607,
-    "rank": 41,
+    "marketcap": 996067310,
+    "rank": 42,
     "count": 16747,
     "render": "butterfly-knife-autotronic_0.38.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been anodized red and uses steel mesh to lighten the weight.",
@@ -2590,13 +2590,14 @@
     "liquidity": 66,
     "steam_last_90d": 722,
     "steam_last_30d": 696,
-    "steam_history_scraped_at": 1784907241073
+    "steam_history_scraped_at": 1796625734673
   },
   {
     "market_hash_name": "Desert Eagle | Printstream (Field-Tested)",
-    "marketcap": 1154566054,
-    "rank": 26,
+    "marketcap": 1173773253,
+    "rank": 25,
     "count": 426827,
+    "steam_history_scraped_at": 1796623215049,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7OeRbKFsJ8-DHG6e1f1iouRoQha-kBkupjDLz9_6c3mWPFBxX8N0EOMIsULpmtHjPuvq41bc2dhAzy3_2ngfvHpt5_FCD_RJLjxjaQ",
     "render": "desert-eagle-printstream_0.38_50.avif",
     "texture": "deag_printstream_tga_cbcc3122.png",
@@ -2614,13 +2615,12 @@
     "steam_last_90d": 32053,
     "steam_last_30d": 18967,
     "steam_last_7d": 2229,
-    "steam_last_24h": 307,
-    "steam_history_scraped_at": 1784904513857
+    "steam_last_24h": 307
   },
   {
     "market_hash_name": "★ Karambit | Doppler (Factory New) - Phase 1",
-    "marketcap": 902725421,
-    "rank": 53,
+    "marketcap": 907614182,
+    "rank": 56,
     "count": 9856,
     "render": "karambit-doppler-phase-1_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iUzv5mvOR7cDm7lA4i4gKJk4jxNWXFb1cpDJR2FOFbsBTql9bjYbzq7gPZiN1MxH7_2ytNuCdpte1UB_Ui5OSJ2GbkVqni",
@@ -2633,13 +2633,13 @@
     "description": "With its curved blade mimicking a tiger's claw, the karambit was developed as part of the southeast Asian martial discipline of silat. The knife is typically used with a reverse grip, with the finger ring on the index finger. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "liquidity": 56,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
-    "steam_history_scraped_at": 1784906983543,
+    "steam_history_scraped_at": 1796625462141,
     "buff_market_id": 6913
   },
   {
     "market_hash_name": "★ Butterfly Knife | Marble Fade (Minimal Wear)",
     "marketcap": 59683937,
-    "rank": 1782,
+    "rank": 1781,
     "count": 485,
     "render": "butterfly-knife-marble-fade_0.08.png",
     "trades_1d": null,
@@ -2659,13 +2659,14 @@
     "steam_last_24h": 1,
     "steam_last_30d": 7,
     "steam_last_7d": 2,
-    "steam_history_scraped_at": 1784907209871
+    "steam_history_scraped_at": 1796625721627
   },
   {
     "market_hash_name": "M4A1-S | Blue Phosphor (Factory New)",
-    "marketcap": 1277597157,
+    "marketcap": 1294119126,
     "rank": 18,
     "count": 30540,
+    "steam_history_scraped_at": 1796624994182,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_GeMWrEwL9lj-NlWiygmBIstgKJk4jxNWWeOg5xDJR2Q-5b5BGwxIDuP7uw4ALa3ohMz3n3iypLvyc55-pQUKct5OSJ2OKlF5Nn",
     "render": "m4a1-s-blue-phosphor_0.07.png",
     "trades_7d": null,
@@ -2683,13 +2684,12 @@
     "steam_last_24h": 2,
     "vcompmatFile": "/weapons/paints/legacy/am_m4a1s_bluesmoke.vcompmat",
     "steam_last_30d": 110,
-    "steam_last_90d": 270,
-    "steam_history_scraped_at": 1784906482674
+    "steam_last_90d": 270
   },
   {
     "market_hash_name": "★ Butterfly Knife | Crimson Web (Field-Tested)",
-    "marketcap": 566021997,
-    "rank": 134,
+    "marketcap": 567784090,
+    "rank": 138,
     "count": 11152,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsBn6v1ut0o95kSi26gBBp5GSEn9_8diiVbVV1CJJyReFc5kLtwYDlY-y34QDW2oJDxSX5iikf7jErvbjdpassNw",
     "render": "butterfly-knife-crimson-web_0.38.png",
@@ -2709,12 +2709,12 @@
     "steam_last_30d": 265,
     "steam_last_7d": 22,
     "steam_last_24h": 3,
-    "steam_history_scraped_at": 1784907179492
+    "steam_history_scraped_at": 1796625690374
   },
   {
     "market_hash_name": "★ Stiletto Knife | Marble Fade (Minimal Wear)",
     "marketcap": 16134812,
-    "rank": 4979,
+    "rank": 4981,
     "count": 511,
     "steam_last_30d": 46,
     "market_first_date": 1554332400000,
@@ -2734,12 +2734,12 @@
     "steam_last_90d": 54,
     "steam_last_24h": 1,
     "liquidity": 54,
-    "steam_history_scraped_at": 1784907429656
+    "steam_history_scraped_at": 1796625957947
   },
   {
     "market_hash_name": "★ Nomad Knife | Slaughter (Factory New)",
-    "marketcap": 90788628,
-    "rank": 1223,
+    "marketcap": 91501381,
+    "rank": 1212,
     "count": 4720,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1U-uaqZ6t_H_GeMX2Vw_x3j-1gSCGn20R15TyGnNv_cS3GZlUnA5smTLEM4xDpx4bmY77h51OMiIJNziX53SJXrnE8R49sMsc",
     "render": "nomad-knife-slaughter_0.07.png",
@@ -2759,13 +2759,14 @@
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
     "steam_last_7d": 29,
     "steam_last_24h": 2,
-    "steam_history_scraped_at": 1784907396869
+    "steam_history_scraped_at": 1796625921517
   },
   {
     "market_hash_name": "AK-47 | Neon Rider (Field-Tested)",
-    "marketcap": 228330711,
-    "rank": 432,
+    "marketcap": 232570835,
+    "rank": 422,
     "count": 70669,
+    "steam_history_scraped_at": 1796623455459,
     "render": "ak-47-neon-rider_0.38_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlV6poL_6sHG6UxPxJveRtRjy-2x9_5GiBmYn4JHiVa1NyXMMkRuNe5ka5k9eyM-q2sQHc2NpCmyWvin5XrnE89iGyCXM",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhjxszJegJM6dO4q5KCk_LmDLbUkmJE5YshjL2W8NWn3Qy1_0FoMTryLNSQewE9MFDX8wTvlee-0MC67cuayCFnpGB8srRZP464",
@@ -2783,13 +2784,12 @@
     "steam_last_30d": 5126,
     "steam_last_7d": 606,
     "steam_last_24h": 81,
-    "liquidity": 92,
-    "steam_history_scraped_at": 1784904794799
+    "liquidity": 92
   },
   {
     "market_hash_name": "★ Flip Knife | Doppler (Factory New) - Phase 1",
-    "marketcap": 237013502,
-    "rank": 412,
+    "marketcap": 240860483,
+    "rank": 408,
     "count": 9864,
     "render": "flip-knife-doppler-phase-1_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH_ScHnecxPxJoOloXCziqhEutDWR1Nf6JHmfPw4kDsQkEeBbtRTsw9CyMu_nslPeg4wRmH2qhy9K7nxp4ukcEf1yIYwwFPU",
@@ -2802,13 +2802,13 @@
     "trades_180d": null,
     "liquidity": 57,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
-    "steam_history_scraped_at": 1784906890207,
+    "steam_history_scraped_at": 1796625356730,
     "buff_market_id": 5953
   },
   {
     "market_hash_name": "★ Talon Knife | Doppler (Factory New) - Phase 1",
     "marketcap": 193977339,
-    "rank": 520,
+    "rank": 526,
     "count": 3310,
     "render": "talon-knife-doppler-phase-1_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_up5oPFlSjuMhRUmoDjUpZjwJSTQAVp5Xco0W7UItUPuk4XiMr_q4gXXidkXzn73jipJvCw-4r1QWPEkr_DX2lrFYLAjoc5U3elI6r0",
@@ -2821,13 +2821,13 @@
     "trades_30d": null,
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1_widow.vcompmat",
-    "steam_history_scraped_at": 1784907458647,
+    "steam_history_scraped_at": 1796626004727,
     "buff_market_id": 5460
   },
   {
     "market_hash_name": "★ Bayonet | Marble Fade (Factory New)",
     "marketcap": 305899555,
-    "rank": 303,
+    "rank": 307,
     "count": 12300,
     "render": "bayonet-marble-fade_0.07.png",
     "trades_7d": null,
@@ -2847,12 +2847,12 @@
     "steam_last_90d": 1245,
     "steam_last_30d": 990,
     "steam_last_24h": 6,
-    "steam_history_scraped_at": 1784906825985
+    "steam_history_scraped_at": 1796625276171
   },
   {
     "market_hash_name": "★ Talon Knife | Tiger Tooth (Factory New)",
-    "marketcap": 576382077,
-    "rank": 129,
+    "marketcap": 576629650,
+    "rank": 132,
     "count": 16505,
     "steam_last_90d": 1338,
     "steam_last_30d": 937,
@@ -2872,12 +2872,12 @@
     "description": "This ivory-handled karambit features brass rivets and saw-tooth ridges, so it cuts on the way in, and tears on the way out. It has been anodized orange and hand-etched in a tiger stripe pattern.\\n\\nLike the tiger it is rare... like the tiger it is deadly...",
     "liquidity": 68,
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
-    "steam_history_scraped_at": 1784907454725
+    "steam_history_scraped_at": 1796625998387
   },
   {
     "market_hash_name": "★ Bayonet | Fade (Factory New)",
-    "marketcap": 185410146,
-    "rank": 559,
+    "marketcap": 185352235,
+    "rank": 570,
     "count": 7239,
     "render": "bayonet-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POvV6JsJPWsAm6Xyfo45-BrHniwzUh24jjVm4qgInnCOA4mDscmEeVcsBXtkN22P-yx5waNg5UFk3tAoG85FQ",
@@ -2897,11 +2897,11 @@
     "steam_last_30d": 224,
     "steam_last_7d": 22,
     "steam_last_90d": 270,
-    "steam_history_scraped_at": 1784906811362
+    "steam_history_scraped_at": 1796625249445
   },
   {
     "market_hash_name": "USP-S | Printstream (Field-Tested)",
-    "marketcap": 758694440,
+    "marketcap": 772275843,
     "rank": 81,
     "count": 266302,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsG3SA_v5kue99XD2hkBwqjDCAnobsLGXFOwQnCZQmE7MPu0G5l9HhNe7q7lOK2tgXmCn4jiofvCZisboKWfZw5OSJ2G1OXXQx",
@@ -2922,13 +2922,14 @@
     "steam_last_7d": 1435,
     "steam_last_24h": 226,
     "vcompmatFile": "/weapons/paints/legacy/cu_usp_printstream.vcompmat",
-    "steam_history_scraped_at": 1784906625464
+    "steam_history_scraped_at": 1796625091620
   },
   {
     "market_hash_name": "★ Bayonet | Doppler (Factory New) - Phase 4",
     "marketcap": 295653993,
-    "rank": 320,
+    "rank": 325,
     "count": 9887,
+    "steam_history_scraped_at": 1796625282572,
     "render": "bayonet-doppler-phase-4_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV6BiMOCfC3Wv0eZ3o-Q9cCW6khUz_WvQmNaqcHvDPVUpC8B5E7ICtkW-wYK0NO204FbW2t1NxC_72y4d53l1o7FVWhjV62M",
     "trades_180d": null,
@@ -2936,14 +2937,14 @@
     "description": "Relatively unchanged in its design since World War II, the bayonet still retains a place in modern military strategy. Bayonet charges have continued to be effective as recently as the second Gulf War and the war in Afghanistan. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784906830567,
     "buff_market_id": 16339
   },
   {
     "market_hash_name": "AK-47 | Fire Serpent (Minimal Wear)",
-    "marketcap": 440183317,
-    "rank": 192,
+    "marketcap": 443230952,
+    "rank": 195,
     "count": 5633,
+    "steam_history_scraped_at": 1796623419048,
     "render": "ak-47-fire-serpent_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0PSneqF-JeKDC2mE_u995LZWTTuygxIYvzSCkpu3cnvFPQB2DpUkROFY4Rntw93lP7i241DbiI1BxSuviHlKunk_6-sHU71lpPMTRLyP4Q",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhjxszOeC9H_9mkhIWFg8j1OO-GqWlD6dN-teXI8oThxg3n8kM5ZD-nJI-UJ1c2MFjU-VXolezugZXpvMyan3I3v3Qjty2OlhKpwUYbndZ_4hw",
@@ -2961,14 +2962,14 @@
     "steam_last_24h": 1,
     "steam_last_7d": 2,
     "steam_last_30d": 8,
-    "steam_last_90d": 10,
-    "steam_history_scraped_at": 1784904748345
+    "steam_last_90d": 10
   },
   {
     "market_hash_name": "★ Falchion Knife | Marble Fade (Factory New)",
-    "marketcap": 199409178,
-    "rank": 506,
+    "marketcap": 199138364,
+    "rank": 508,
     "count": 15045,
+    "steam_history_scraped_at": 1796625599982,
     "render": "falchion-knife-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-SA1idwPx0vORWSSi3kCIrujqNjsGqdXrFbFIlA8QjTO8Lu0O7m921ZLy05gfXj99Aziz_2nscuic6sr4AT-N7rSTjmXt5",
     "trades_30d": null,
@@ -2986,27 +2987,27 @@
     "steam_last_24h": 13,
     "vcompmatFile": "/weapons/paints/legacy/am_marble_fade.vcompmat",
     "steam_last_7d": 102,
-    "liquidity": 71,
-    "steam_history_scraped_at": 1784907109006
+    "liquidity": 71
   },
   {
     "market_hash_name": "★ Skeleton Knife | Doppler (Factory New) - Phase 2",
     "marketcap": 153409143,
-    "rank": 698,
+    "rank": 703,
     "count": 2893,
+    "steam_history_scraped_at": 1796630746234,
     "texture": "smoke2_psd_cdf5ba83.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1iUzv5mvOR7cDm7lA4i4QKJk4jxNWWTZg5zDpV4R-QOsEO7lNa2NL_h41Da34tCyCiqhyxN6yxv4OoBVqcs5OSJ2Fw1OS4C",
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
-    "steam_history_scraped_at": 1784912358112,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 55,
     "buff_market_id": 33284
   },
   {
     "market_hash_name": "★ Sport Gloves | Bronze Morph (Field-Tested)",
-    "marketcap": 158182353,
-    "rank": 663,
+    "marketcap": 157768186,
+    "rank": 678,
     "count": 29583,
+    "steam_history_scraped_at": 1796626064795,
     "render": "sport-gloves-bronze-morph_0.38.png",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. These synthetic red and green gloves are quick drying and breathable.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Tk5UvzWCL2kpn2-DFk_OKherB0H-CcB3Sfz9Fwou5ucDu2kSIgoTiAlLD0JC_OK1s-X5sjF-8JsRC6kIC2M7mx5AyKi90WzXn23ChJ6Cw_6-0BVaMnrqfUjRaBb-Okq4oSIw",
@@ -3023,14 +3024,14 @@
     "vcompmatFile": "/weapons/paints/legacy/sporty_poison_frog_red_green.vcompmat",
     "steam_last_24h": 28,
     "steam_last_90d": 2654,
-    "steam_last_30d": 2068,
-    "steam_history_scraped_at": 1784907511064
+    "steam_last_30d": 2068
   },
   {
     "market_hash_name": "Desert Eagle | Printstream (Battle-Scarred)",
-    "marketcap": 177685060,
-    "rank": 583,
+    "marketcap": 172816977,
+    "rank": 608,
     "count": 69544,
+    "steam_history_scraped_at": 1796623214858,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7OeRbKFsJ8-DHG6e1f1iouRoQha7kBwxqnPQnNmqcSrCPVVzDJB3ROVZ5xLpkIbvY-qws1CLgo5Dny783HtK6yts_a9cBrhYI1Ka",
     "render": "desert-eagle-printstream_0.80_50.avif",
     "trades_7d": null,
@@ -3048,13 +3049,12 @@
     "steam_last_90d": 11434,
     "steam_last_30d": 6326,
     "steam_last_7d": 650,
-    "steam_last_24h": 89,
-    "steam_history_scraped_at": 1784904512937
+    "steam_last_24h": 89
   },
   {
     "market_hash_name": "★ Butterfly Knife | Freehand (Well-Worn)",
-    "marketcap": 42528249,
-    "rank": 2429,
+    "marketcap": 42684183,
+    "rank": 2426,
     "count": 993,
     "render": "butterfly-knife-freehand_0.45.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been painted black and purple, then decorated with a metallic marker.",
@@ -3074,13 +3074,14 @@
     "steam_last_24h": 1,
     "liquidity": 55,
     "steam_last_30d": 65,
-    "steam_history_scraped_at": 1784907219399
+    "steam_history_scraped_at": 1796625728164
   },
   {
     "market_hash_name": "★ Sport Gloves | Amphibious (Well-Worn)",
     "marketcap": 74466869,
-    "rank": 1474,
+    "rank": 1478,
     "count": 4254,
+    "steam_history_scraped_at": 1796626064215,
     "render": "sport-gloves-amphibious_0.45.png",
     "trades_1d": null,
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. These synthetic blue and white gloves are quick drying and breathable.",
@@ -3097,13 +3098,12 @@
     "steam_last_90d": 420,
     "steam_last_30d": 370,
     "steam_last_7d": 14,
-    "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907508004
+    "steam_last_24h": 1
   },
   {
     "market_hash_name": "★ Stiletto Knife | Crimson Web (Field-Tested)",
     "marketcap": 90245451,
-    "rank": 1229,
+    "rank": 1231,
     "count": 4863,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-bF1iHxOxlj-xsSyCmmFNz5mjdmNioc3uVagEhCJNxFrRc4EW9ktTlY-u3sgWN3d4RySr63CJO8G81tId39Y7c",
     "render": "stiletto-knife-crimson-web_0.38.png",
@@ -3123,13 +3123,14 @@
     "liquidity": 60,
     "steam_last_7d": 34,
     "steam_last_24h": 4,
-    "steam_history_scraped_at": 1784907412095
+    "steam_history_scraped_at": 1796625935515
   },
   {
     "market_hash_name": "★ Bayonet | Slaughter (Minimal Wear)",
-    "marketcap": 86720742,
-    "rank": 1274,
+    "marketcap": 84203880,
+    "rank": 1314,
     "count": 3762,
+    "steam_history_scraped_at": 1796625260909,
     "render": "bayonet-slaughter_0.15.png",
     "trades_1d": null,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV75oIuKSMWuZxuZi_uU7HyjhwUh-tm_Xydmuc3nGbwN2ApAmQeNfsUXtktOzYuLm5FPajN9bjXKpLQ8HVlE",
@@ -3147,13 +3148,12 @@
     "liquidity": 59,
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
     "steam_last_24h": 1,
-    "steam_last_7d": 12,
-    "steam_history_scraped_at": 1784906814007
+    "steam_last_7d": 12
   },
   {
     "market_hash_name": "★ Flip Knife | Slaughter (Minimal Wear)",
     "marketcap": 77655878,
-    "rank": 1408,
+    "rank": 1407,
     "count": 3863,
     "render": "flip-knife-slaughter_0.15.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d4_u-V6VgH-qWDHWR_uJ_t-l9AXrrl0905Gjcm4uqcSmWblNzD8Z2QrZbtkK5ldTmY-rqtAba399BzyjgznQejSHMqZo",
@@ -3173,13 +3173,14 @@
     "steam_last_30d": 173,
     "steam_last_7d": 10,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784906872284
+    "steam_history_scraped_at": 1796625338720
   },
   {
     "market_hash_name": "AK-47 | Bloodsport (Well-Worn)",
-    "marketcap": 60542671,
-    "rank": 1763,
+    "marketcap": 55483137,
+    "rank": 1904,
     "count": 6605,
+    "steam_history_scraped_at": 1796623451717,
     "render": "ak-47-bloodsport_0.45_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSIvycAWOD0eFkpN5kSi26gBBpt2nXntmoeC3GbAEnDJQiROIIs0SxkdDgMOLm7lGN2YgWnyX23HtOvzErvbh31ioYgg",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhnwMzJemkV0966m4-PhOf7Ia_um25V4dB8xO3Hpdn22lWxqUc9Zmr0J9XBIw89M1GGqFC8ybzvgMLvvJ6azSE1viM8pSGK5KY2J5A",
@@ -3197,13 +3198,12 @@
     "steam_last_90d": 747,
     "steam_last_7d": 35,
     "steam_last_30d": 431,
-    "steam_last_24h": 4,
-    "steam_history_scraped_at": 1784904784048
+    "steam_last_24h": 4
   },
   {
     "market_hash_name": "★ Bowie Knife | Doppler (Factory New) - Phase 2",
-    "marketcap": 63013555,
-    "rank": 1704,
+    "marketcap": 64807208,
+    "rank": 1668,
     "count": 3061,
     "render": "bowie-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-uC4YbJsLM-RAXCZxNF3vd5tQDmjmRg1jC2Nm5z8cxTLN1F4TowiELQMtkG_ldDvNOri4VDXioMTxC6s2CJN7C1osOtXAqMk__eCiV2UL_RjtoCtKbyV",
@@ -3216,14 +3216,15 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907163867,
+    "steam_history_scraped_at": 1796625668815,
     "buff_market_id": 4720
   },
   {
     "market_hash_name": "★ Nomad Knife | Fade (Factory New)",
     "marketcap": 263198837,
-    "rank": 368,
+    "rank": 372,
     "count": 12692,
+    "steam_history_scraped_at": 1796625912705,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1U-uaqZ6t_H_GSMWGRxetJvOhuRz39wUUksW7Vm4n7d3yUO1InXsdxTeQDukO4l9zuN7_j5QzYjIlFy3n6jDQJsHjNMoy1vA",
     "render": "nomad-knife-fade_0.07.png",
     "trades_1d": null,
@@ -3241,13 +3242,12 @@
     "steam_last_90d": 404,
     "steam_last_7d": 38,
     "steam_last_24h": 4,
-    "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
-    "steam_history_scraped_at": 1784907392865
+    "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat"
   },
   {
     "market_hash_name": "★ Sport Gloves | Vice (Well-Worn)",
     "marketcap": 103739491,
-    "rank": 1047,
+    "rank": 1051,
     "count": 4204,
     "steam_last_90d": 208,
     "render": "sport-gloves-vice_0.45.png",
@@ -3266,12 +3266,12 @@
     "steam_last_30d": 181,
     "steam_last_7d": 13,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907513109
+    "steam_history_scraped_at": 1796626069570
   },
   {
     "market_hash_name": "★ Butterfly Knife | Case Hardened (Minimal Wear)",
     "marketcap": 245519842,
-    "rank": 399,
+    "rank": 401,
     "count": 4085,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsD3avzud6teVWQyC0nQlp5z6AyN_7I3mfOFQnApUlFrMN5BbpwdbhP-vgs1Pd3dpBmXr9jnwf6DErvbim1G57Bg",
     "render": "butterfly-knife-case-hardened_0.15.png",
@@ -3291,13 +3291,14 @@
     "vcompmatFile": "/weapons/paints/legacy/aq_oiled.vcompmat",
     "steam_last_7d": 6,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907197969
+    "steam_history_scraped_at": 1796625700590
   },
   {
     "market_hash_name": "M4A4 | Poseidon (Minimal Wear)",
-    "marketcap": 166440381,
-    "rank": 624,
+    "marketcap": 166424557,
+    "rank": 630,
     "count": 1978,
+    "steam_history_scraped_at": 1796623822212,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwiFO0OKhe6FkJP-dMWuZxuZi_uM9Sn23xkx_sG3VyNyqcnnFZgchDMYjQuMJtRHuw9PvZuPjtlCI3d9bjXKpHL2aoaM",
     "trades_7d": null,
     "render": "m4a4-poseidon_0.15.png",
@@ -3315,12 +3316,11 @@
     "steam_last_90d": 6,
     "steam_last_30d": 2,
     "vcompmatFile": "/weapons/paints/legacy/cu_poseidon.vcompmat",
-    "liquidity": 52,
-    "steam_history_scraped_at": 1784905196532
+    "liquidity": 52
   },
   {
     "market_hash_name": "Desert Eagle | Code Red (Field-Tested)",
-    "marketcap": 228806059,
+    "marketcap": 229834864,
     "rank": 430,
     "count": 68587,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWaXxvxzo_JmXRa-kBkupjDLzd2qIH_DPQcpA8YjFuQP50a7moKyMuK35QyK3t0WnC75iC5B53w-5PFCD_THYZfD3g",
@@ -3341,11 +3341,11 @@
     "steam_last_90d": 10273,
     "steam_last_30d": 5916,
     "steam_last_7d": 563,
-    "steam_history_scraped_at": 1784904500138
+    "steam_history_scraped_at": 1796623204075
   },
   {
     "market_hash_name": "★ M9 Bayonet | Tiger Tooth (Factory New)",
-    "marketcap": 570745982,
+    "marketcap": 577647264,
     "rank": 130,
     "count": 12412,
     "render": "m9-bayonet-tiger-tooth_0.07.png",
@@ -3366,13 +3366,14 @@
     "steam_last_7d": 31,
     "steam_last_24h": 5,
     "steam_last_90d": 588,
-    "steam_history_scraped_at": 1784907021572
+    "steam_history_scraped_at": 1796625500959
   },
   {
     "market_hash_name": "AK-47 | Case Hardened (Minimal Wear)",
     "marketcap": 754418266,
     "rank": 86,
     "count": 37466,
+    "steam_history_scraped_at": 1796623412015,
     "render": "ak-47-case-hardened_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiNK0P2nZKFpH_yaCW-Ej7sk5bE8Sn-2lEpz4zndzoyvdHuUPwFzWZYiE7EK4Bi4k9TlY-y24FbAy9USGSiZd5Q",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhhwszHeDFH6OO6nYeDg7mtYbiJkjoDvcAlj7yVotmtjAfjrkpoZW36IoaWclM3MFnY8lK9k-vnm9bi67lSw9Es",
@@ -3390,13 +3391,12 @@
     "steam_last_30d": 271,
     "steam_last_7d": 35,
     "steam_last_24h": 8,
-    "liquidity": 62,
-    "steam_history_scraped_at": 1784904734433
+    "liquidity": 62
   },
   {
     "market_hash_name": "★ Stiletto Knife | Doppler (Factory New) - Phase 3",
     "marketcap": 112274787,
-    "rank": 956,
+    "rank": 964,
     "count": 3277,
     "render": "stiletto-knife-doppler-phase-3_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1iUzv5mvOR7cDm7lA4i4AKJk4jxNWXBPQ8lCcR2E-QLsRXuwNHuMeiwsQKIjokWm3r2hytIvypp4O4BBaIi5OSJ2HdaKYE7",
@@ -3409,13 +3409,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase3.vcompmat",
     "liquidity": 57,
-    "steam_history_scraped_at": 1784907436257,
+    "steam_history_scraped_at": 1796625965937,
     "buff_market_id": 10001
   },
   {
     "market_hash_name": "★ Bayonet | Doppler (Factory New) - Phase 1",
-    "marketcap": 288838757,
-    "rank": 328,
+    "marketcap": 295008985,
+    "rank": 327,
     "count": 10017,
     "render": "bayonet-doppler-phase-1_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV6BiMOCfC3Wv0eZ3o-Q4cCW6khUz_TvWmIygcnnGaVIlC5N5QOINt0S8lYDkMOu2sgTWgoxExCmqi3hN7i11o7FV2n5aQD4",
@@ -3428,13 +3428,13 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase1.vcompmat",
     "liquidity": 56,
-    "steam_history_scraped_at": 1784906829006,
+    "steam_history_scraped_at": 1796625281306,
     "buff_market_id": 16339
   },
   {
     "market_hash_name": "★ Sport Gloves | Violet Beadwork (Well-Worn)",
-    "marketcap": 6893754,
-    "rank": 7921,
+    "marketcap": 6448225,
+    "rank": 8151,
     "count": 373,
     "market_first_date": 1773993600000,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_sport_beadwork_diamonds_purple.vcompmat",
@@ -3446,8 +3446,8 @@
   },
   {
     "market_hash_name": "★ Talon Knife | Doppler (Factory New) - Phase 2",
-    "marketcap": 239199589,
-    "rank": 407,
+    "marketcap": 240720597,
+    "rank": 409,
     "count": 3373,
     "render": "talon-knife-doppler-phase-2_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_up5oPFlSjuMhRUmoDjXpZjwJSTQAVp5Xco0W-MOsxPpkILlN-zmtg3YiYlEz3qqiyxAuHw55ecHUaAl8qDR3A7EOOUjoc5UCy3x4c0",
@@ -3460,14 +3460,15 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase2_widow.vcompmat",
     "liquidity": 49,
-    "steam_history_scraped_at": 1784907462386,
+    "steam_history_scraped_at": 1796626004546,
     "buff_market_id": 5460
   },
   {
     "market_hash_name": "AK-47 | Neon Rider (Minimal Wear)",
     "marketcap": 185530394,
-    "rank": 558,
+    "rank": 567,
     "count": 37413,
+    "steam_history_scraped_at": 1796623456065,
     "render": "ak-47-neon-rider_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlV6poL_6sHG6UxPxJvOhuRz39xkQhsTnVzoygdy7Ea1UoCZQkRe9bs0brl9TvN-m0tVHYjY5CyS35jjQJsHhk4o5zcA",
     "market_first_date": 1533250800000,
@@ -3485,13 +3486,12 @@
     "steam_last_30d": 1237,
     "steam_last_7d": 169,
     "liquidity": 75,
-    "steam_last_24h": 22,
-    "steam_history_scraped_at": 1784904790164
+    "steam_last_24h": 22
   },
   {
     "market_hash_name": "★ Specialist Gloves | Crimson Web (Well-Worn)",
     "marketcap": 37287691,
-    "rank": 2732,
+    "rank": 2733,
     "count": 4150,
     "render": "specialist-gloves-crimson-web_0.45.png",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating. These red and grey gloves have been printed with a rubberized webs pattern.",
@@ -3510,12 +3510,12 @@
     "steam_last_30d": 326,
     "steam_last_90d": 465,
     "steam_last_7d": 16,
-    "steam_history_scraped_at": 1784907551489
+    "steam_history_scraped_at": 1796626142163
   },
   {
     "market_hash_name": "★ Bowie Knife | Gamma Doppler (Factory New) - Phase 2",
     "marketcap": 94082108,
-    "rank": 1162,
+    "rank": 1172,
     "count": 6605,
     "render": "bowie-knife-gamma-doppler-phase-2_0.07.png",
     "description": "This full-tang sawback Bowie knife is designed for heavy use in brutal survival situations. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
@@ -3528,12 +3528,12 @@
     "trades_180d": null,
     "liquidity": 56,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase2.vcompmat",
-    "steam_history_scraped_at": 1784907168480,
+    "steam_history_scraped_at": 1796625672384,
     "buff_market_id": 20306
   },
   {
     "market_hash_name": "M4A1-S | Printstream (Field-Tested)",
-    "marketcap": 1147724833,
+    "marketcap": 1158572040,
     "rank": 27,
     "count": 90393,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9lj_F7Rienhgk1tjyIpYL8JSLSMxghAsBwQeMN5BHtlIblZuLr4Q3biNkRmH_5iX5Muypj47pWA6EsqPaGkUifZp-rQ1Ym",
@@ -3554,12 +3554,12 @@
     "liquidity": 72,
     "steam_last_7d": 118,
     "steam_last_90d": 1799,
-    "steam_history_scraped_at": 1784906455970
+    "steam_history_scraped_at": 1796624990013
   },
   {
     "market_hash_name": "M4A1-S | Printstream (Battle-Scarred)",
-    "marketcap": 122668392,
-    "rank": 878,
+    "marketcap": 122583668,
+    "rank": 887,
     "count": 12103,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9lj_F7Rienhgk1tjyIpYf8ID3ecAZyWJAkEbNY5hOwx9zvMrng4VfXiopMxHqtjC5A7Sw-tbxXUaAn8qTJz1aWlVg16BM",
     "render": "m4a1-s-printstream_0.80.png",
@@ -3579,12 +3579,12 @@
     "steam_last_7d": 39,
     "steam_last_30d": 375,
     "steam_last_24h": 4,
-    "steam_history_scraped_at": 1784906456228
+    "steam_history_scraped_at": 1796624990734
   },
   {
     "market_hash_name": "★ Specialist Gloves | Lime Polycam (Well-Worn)",
-    "marketcap": 8018396,
-    "rank": 7431,
+    "marketcap": 8124324,
+    "rank": 7393,
     "count": 417,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_specialist_abstract_green.vcompmat",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating.",
@@ -3595,9 +3595,10 @@
   },
   {
     "market_hash_name": "★ Butterfly Knife | Bright Water (Factory New)",
-    "marketcap": 254196992,
+    "marketcap": 255048451,
     "rank": 385,
     "count": 5639,
+    "steam_history_scraped_at": 1796625725481,
     "render": "butterfly-knife-bright-water_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsBn6vzu1zse9WRCe6kxgY6m26lob-KT-JbgckDsR5TeRftkKwxN3mY7nq7wbci4hBzy783X5P7iZp67sEWaV0qbqX0V8sk0fSOA",
     "trades_7d": null,
@@ -3615,14 +3616,14 @@
     "liquidity": 60,
     "steam_last_90d": 333,
     "steam_last_30d": 274,
-    "steam_last_7d": 12,
-    "steam_history_scraped_at": 1784907220528
+    "steam_last_7d": 12
   },
   {
     "market_hash_name": "AK-47 | Vulcan (Minimal Wear)",
-    "marketcap": 852007185,
+    "marketcap": 849936158,
     "rank": 67,
     "count": 33951,
+    "steam_history_scraped_at": 1796623426065,
     "render": "ak-47-vulcan_0.15_50.avif",
     "description": "Powerful and reliable, the AK-47 is one of the most popular assault rifles in the world. It is most deadly in short, controlled bursts of fire. It has been custom painted in a sports inspired design.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8",
@@ -3640,13 +3641,12 @@
     "steam_last_30d": 229,
     "steam_last_7d": 7,
     "steam_last_24h": 1,
-    "liquidity": 61,
-    "steam_history_scraped_at": 1784904758869
+    "liquidity": 61
   },
   {
     "market_hash_name": "★ Bowie Knife | Lore (Well-Worn)",
     "marketcap": 34648519,
-    "rank": 2871,
+    "rank": 2869,
     "count": 5766,
     "render": "bowie-knife-lore_0.45.png",
     "trades_7d": null,
@@ -3666,12 +3666,12 @@
     "steam_last_7d": 74,
     "steam_last_24h": 12,
     "vcompmatFile": "/weapons/paints/legacy/cu_bowie_lore.vcompmat",
-    "steam_history_scraped_at": 1784907175504
+    "steam_history_scraped_at": 1796625681570
   },
   {
     "market_hash_name": "★ Sport Gloves | Amphibious (Battle-Scarred)",
-    "marketcap": 98758547,
-    "rank": 1117,
+    "marketcap": 99560223,
+    "rank": 1111,
     "count": 6625,
     "render": "sport-gloves-amphibious_0.80.png",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. These synthetic blue and white gloves are quick drying and breathable.",
@@ -3690,12 +3690,12 @@
     "steam_last_7d": 49,
     "steam_last_24h": 8,
     "steam_last_90d": 1065,
-    "steam_history_scraped_at": 1784907510246
+    "steam_history_scraped_at": 1796626064536
   },
   {
     "market_hash_name": "★ Shadow Daggers | Marble Fade (Factory New)",
-    "marketcap": 88393203,
-    "rank": 1254,
+    "marketcap": 89038828,
+    "rank": 1252,
     "count": 14347,
     "render": "shadow-daggers-marble-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1L-uGmV6VgH_2SHGWcxNFwseVscCW6khUz_T_dyI2tJXrFbQN2X5MjTLUCtEa5kYXnYuPh5QGLjowUxXitjixA7nl1o7FVu7_YRqU",
@@ -3715,13 +3715,14 @@
     "steam_last_30d": 1243,
     "steam_last_24h": 18,
     "liquidity": 72,
-    "steam_history_scraped_at": 1784907257111
+    "steam_history_scraped_at": 1796625765895
   },
   {
     "market_hash_name": "AK-47 | Neon Revolution (Minimal Wear)",
-    "marketcap": 506861319,
-    "rank": 156,
+    "marketcap": 509957382,
+    "rank": 157,
     "count": 59540,
+    "steam_history_scraped_at": 1796623448065,
     "render": "ak-47-neon-revolution_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIf6SHGSY2NF6ueZhW2e3w0524mjQzomreXqVbAAhWJF3RuZfuxC5x920Yurh7gONjY0RxHr4kGoXuT5bpI-V",
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhjxszJemkV0924lZKIn-7LP7LWnn8fvsAo0u-R9trzi1bs-hI9NjqiJIXGdwBrNAzW8li4w7jqhcW16cvAzWwj5HdQlBgtMw",
@@ -3739,13 +3740,12 @@
     "steam_last_24h": 57,
     "vcompmatFile": "/weapons/paints/legacy/cu_ak47_anarchy.vcompmat",
     "steam_last_90d": 5253,
-    "steam_last_30d": 3454,
-    "steam_history_scraped_at": 1784904781784
+    "steam_last_30d": 3454
   },
   {
     "market_hash_name": "★ Skeleton Knife | Ultraviolet (Minimal Wear)",
-    "marketcap": 29380905,
-    "rank": 3293,
+    "marketcap": 29353973,
+    "rank": 3292,
     "count": 1795,
     "steam_last_7d": 7,
     "steam_last_24h": 1,
@@ -3753,7 +3753,7 @@
     "description": "This skeletonized-tang knife has been taped at the handle for improved grip. The hole allows a finger to be threaded through for stability and safety. It has individual parts spray-painted solid colors in a black and purple color scheme.\\n\\nElegant design paired with brutal intent",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-AAViA1PxmvORWQyC0nQlp4WTSnN74J3PCOAF0A5V3R-ACsUS6kYCzYrzk7geI2YlMzS2r2i1NvzErvbhVpSdBEA",
     "market_first_date": 1744254000000,
-    "steam_history_scraped_at": 1784912375589,
+    "steam_history_scraped_at": 1796630749352,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfwPjNfThW49KJh4-0h-LmI7fUqWdY781lxLuYooqkiVLsrhVrN2D0I4SSegVqY1uErgTox-ft08S-tZ3InCZkvnE8pSGKlHKKQAo",
     "vcompmatFile": "/weapons/paints/legacy/so_purple.vcompmat",
     "liquidity": 55,
@@ -3763,7 +3763,7 @@
   {
     "market_hash_name": "Sir Bloody Loudmouth Darryl | The Professionals",
     "marketcap": 15984540,
-    "rank": 5003,
+    "rank": 5010,
     "count": 3861,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oYby8iRe_OGnZ6psLM-FD3WWlaAlsrk9G3C1xkl-5T_Vyo6odSmWPFRzC5FyEONfuhK9lYG2Nem04gPclcsbmsgBcrK7",
     "buff_market_id": 25,
@@ -3780,8 +3780,9 @@
   {
     "market_hash_name": "★ Broken Fang Gloves | Jade (Field-Tested)",
     "marketcap": 129832224,
-    "rank": 826,
+    "rank": 835,
     "count": 23770,
+    "steam_history_scraped_at": 1796626050448,
     "render": "broken-fang-gloves-jade_0.38.png",
     "trades_30d": null,
     "description": "These fingerless gloves have been decorated with metal studs and the Operation Broken Fang logo.",
@@ -3798,20 +3799,19 @@
     "steam_last_30d": 1858,
     "steam_last_7d": 199,
     "steam_last_24h": 21,
-    "liquidity": 80,
-    "steam_history_scraped_at": 1784907498423
+    "liquidity": 80
   },
   {
     "market_hash_name": "★ Paracord Knife | Tiger Tooth (Factory New)",
-    "marketcap": 107257073,
-    "rank": 1006,
+    "marketcap": 106261770,
+    "rank": 1020,
     "count": 13096,
     "buff_market_id": 33601,
     "market_first_date": 1744092000000,
     "texture": "tiger_psd_7dbb6a26.png",
     "description": "This fixed-blade survival knife is designed to withstand being used as both a weapon and a tool, such as for setting traps, hunting animals or cutting foliage. The handle is wrapped in a length of multi-purpose paracord. It has been anodized orange and hand-etched in a tiger stripe pattern.\\n\\nLike the tiger it is rare... like the tiger it is deadly...",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y4OCqV6VjH-SaCWKC_uFkse9uSha_nBovp3OGnon7dXufZwcnC5cjEO8M5BDrw4LlNuvq5ADWid4XnCX63yxM5i8-_a9cBvWv3FY7",
-    "steam_history_scraped_at": 1784912364531,
+    "steam_history_scraped_at": 1796630751878,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJf0PzadQJD4uOinYeOhcj7IbrfkW5u5Mx2gv2P9ojzigDk80ptZGj2d9OddFA-MgmG-FC_ye3qjZTp7szAzSNlvygisGGdwULp1NcHEQ",
     "steam_last_90d": 1330,
     "vcompmatFile": "/weapons/paints/legacy/an_tiger_orange.vcompmat",
@@ -3822,9 +3822,10 @@
   },
   {
     "market_hash_name": "AK-47 | Vulcan (Field-Tested)",
-    "marketcap": 493519646,
-    "rank": 166,
+    "marketcap": 492963003,
+    "rank": 169,
     "count": 37110,
+    "steam_history_scraped_at": 1796623425041,
     "render": "ak-47-vulcan_0.38_50.avif",
     "description": "Powerful and reliable, the AK-47 is one of the most popular assault rifles in the world. It is most deadly in short, controlled bursts of fire. It has been custom painted in a sports inspired design.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uNztOh8QmeylBh1426Gz437JyrEOA5zD5N0Q-MOsEG4moe2Yrjr5w2Pid8Rnir3kGoXuUSY1H7U",
@@ -3842,14 +3843,14 @@
     "steam_last_90d": 737,
     "steam_last_30d": 427,
     "steam_last_7d": 41,
-    "steam_last_24h": 5,
-    "steam_history_scraped_at": 1784904756443
+    "steam_last_24h": 5
   },
   {
     "market_hash_name": "Glock-18 | Gamma Doppler (Factory New) - Phase 2",
     "marketcap": 88806983,
-    "rank": 1247,
+    "rank": 1255,
     "count": 10843,
+    "steam_history_scraped_at": 1796623397467,
     "description": "The Glock 18 is a serviceable first-round pistol that works best against unarmored opponents and is capable of firing three-round bursts. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1a4s2paalgIc-XAXeAzetkj_FhTjq2xyIgvzKGkbD1KCzPKhgnC5pwTLNYsRLrlNXlMe-05gDZ3toWyCmqhyhP5y9r6udQWKIk__XUkUifZoShMfFw",
     "render": "glock-18-gamma-doppler-phase-2_0.07_50.avif",
@@ -3861,13 +3862,12 @@
     "trades_180d": null,
     "liquidity": 53,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase2_glock.vcompmat",
-    "steam_history_scraped_at": 1784904721108,
     "buff_market_id": 19580
   },
   {
     "market_hash_name": "AWP | Asiimov (Well-Worn)",
-    "marketcap": 211772870,
-    "rank": 465,
+    "marketcap": 216302950,
+    "rank": 462,
     "count": 33556,
     "render": "awp-asiimov_0.45_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V6V-Kf2cGFidxOp_pewnF3nhxEt0sGnSzN76dH3GOg9xC8FyEORftRe-x9PuYurq71bW3d8UnjK-0H0YSTpMGQ",
@@ -3887,13 +3887,14 @@
     "steam_last_24h": 6,
     "liquidity": 67,
     "vcompmatFile": "/weapons/paints/legacy/cu_awp_asimov.vcompmat",
-    "steam_history_scraped_at": 1784904904852
+    "steam_history_scraped_at": 1796623556666
   },
   {
     "market_hash_name": "Glock-18 | Fade (Factory New)",
-    "marketcap": 548654659,
-    "rank": 144,
+    "marketcap": 607175680,
+    "rank": 120,
     "count": 4868,
+    "steam_history_scraped_at": 1796623341201,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2kpnj9h1a7s2oaaBoH_yaCW-Ej-8u5bZvHnq1w0Vz62TUzNj4eCiVblMmXMAkROJeskLpkdXjMrzksVTAy9US8PY25So",
     "render": "glock-18-fade_0.07_50.avif",
     "trades_1d": null,
@@ -3911,13 +3912,12 @@
     "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
     "steam_last_30d": 1,
     "liquidity": 52,
-    "steam_last_90d": 1,
-    "steam_history_scraped_at": 1784904663924
+    "steam_last_90d": 1
   },
   {
     "market_hash_name": "★ Stiletto Knife | Slaughter (Factory New)",
     "marketcap": 92632747,
-    "rank": 1183,
+    "rank": 1193,
     "count": 3092,
     "render": "stiletto-knife-slaughter_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1iKxOxksd5lRi67gVNy4GjTydv9JHvEZgJzC5NxTecD4xe9ltGxP7_r7gaK34hMzyr_jiob8G81tBYNQxXS",
@@ -3937,13 +3937,14 @@
     "steam_last_30d": 317,
     "steam_last_7d": 12,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907418159
+    "steam_history_scraped_at": 1796625944424
   },
   {
     "market_hash_name": "AK-47 | Asiimov (Minimal Wear)",
-    "marketcap": 428225480,
-    "rank": 202,
+    "marketcap": 428538053,
+    "rank": 203,
     "count": 104191,
+    "steam_history_scraped_at": 1796623462637,
     "render": "ak-47-asiimov_0.15_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSIeOaB2qf19F6ueZhW2e2wEt-t2jcytf6dymSO1JxA5oiRecLsRa5kIfkYr-241aLgotHz3-rkGoXuUp8oX57",
     "steam_image_hash": "https://community.cloudflare.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot7HxfDhjxszJemkV092lnYmGmOHLP7LWnn8fvpMkjOqS99Smiwzk_0VvamH0LIHEdwFqYw2G_QC3lefsjZS4uJXLyWwj5HclxVTx0A",
@@ -3961,13 +3962,12 @@
     "steam_last_90d": 7276,
     "steam_last_30d": 3749,
     "steam_last_7d": 522,
-    "steam_last_24h": 56,
-    "steam_history_scraped_at": 1784904799887
+    "steam_last_24h": 56
   },
   {
     "market_hash_name": "★ Driver Gloves | Plum Quill (Battle-Scarred)",
     "marketcap": 4785237,
-    "rank": 9227,
+    "rank": 9241,
     "count": 624,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_driver_ostrich_purple.vcompmat",
     "description": "These driving gloves offer protection from the elements while still maintaining tactile sensation.",
@@ -3978,8 +3978,8 @@
   },
   {
     "market_hash_name": "★ Skeleton Knife | Slaughter (Field-Tested)",
-    "marketcap": 42967762,
-    "rank": 2408,
+    "marketcap": 43279784,
+    "rank": 2404,
     "count": 1600,
     "render": "skeleton-knife-slaughter_0.26.png",
     "trades_1d": null,
@@ -3999,12 +3999,12 @@
     "steam_last_7d": 2,
     "vcompmatFile": "/weapons/paints/legacy/am_zebra.vcompmat",
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907469927
+    "steam_history_scraped_at": 1796626019450
   },
   {
     "market_hash_name": "★ M9 Bayonet | Slaughter (Factory New)",
-    "marketcap": 170624438,
-    "rank": 604,
+    "marketcap": 170193133,
+    "rank": 615,
     "count": 2875,
     "steam_last_90d": 50,
     "render": "m9-bayonet-slaughter_0.07.png",
@@ -4024,12 +4024,12 @@
     "steam_last_30d": 47,
     "steam_last_7d": 1,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907008898
+    "steam_history_scraped_at": 1796625490814
   },
   {
     "market_hash_name": "★ Butterfly Knife | Autotronic (Battle-Scarred)",
-    "marketcap": 188399293,
-    "rank": 548,
+    "marketcap": 191341685,
+    "rank": 539,
     "count": 3918,
     "render": "butterfly-knife-autotronic_0.85.png",
     "description": "This is a custom-designed balisong, commonly known as a butterfly knife. The defining characteristic of this weapon is the fan-like opening of a freely pivoting blade, allowing rapid deployment or concealment. As a result, butterfly knives are outlawed in many countries. It has been anodized red and uses steel mesh to lighten the weight.",
@@ -4049,12 +4049,12 @@
     "steam_last_30d": 179,
     "steam_last_7d": 19,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907227144
+    "steam_history_scraped_at": 1796625734965
   },
   {
     "market_hash_name": "★ M9 Bayonet | Freehand (Field-Tested)",
-    "marketcap": 155613741,
-    "rank": 679,
+    "marketcap": 155571911,
+    "rank": 687,
     "count": 5976,
     "trades_7d": null,
     "render": "m9-bayonet-freehand_0.38.png",
@@ -4074,12 +4074,12 @@
     "steam_last_7d": 22,
     "steam_last_24h": 4,
     "steam_last_90d": 292,
-    "steam_history_scraped_at": 1784907039130
+    "steam_history_scraped_at": 1796625521527
   },
   {
     "market_hash_name": "★ Bayonet | Gamma Doppler (Factory New) - Phase 2",
-    "marketcap": 134483376,
-    "rank": 801,
+    "marketcap": 139363563,
+    "rank": 781,
     "count": 3198,
     "render": "bayonet-gamma-doppler-phase-2_0.07.png",
     "description": "Relatively unchanged in its design since World War II, the bayonet still retains a place in modern military strategy. Bayonet charges have continued to be effective as recently as the second Gulf War and the war in Afghanistan. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.",
@@ -4092,13 +4092,13 @@
     "trades_180d": null,
     "liquidity": 52,
     "vcompmatFile": "/weapons/paints/legacy/am_gamma_doppler_phase2.vcompmat",
-    "steam_history_scraped_at": 1784906836551,
+    "steam_history_scraped_at": 1796625288329,
     "buff_market_id": 9616
   },
   {
     "market_hash_name": "★ Specialist Gloves | Lime Polycam (Battle-Scarred)",
     "marketcap": 8884008,
-    "rank": 7052,
+    "rank": 7062,
     "count": 574,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_specialist_abstract_green.vcompmat",
     "description": "Durable, breathable, and stylish; these gloves are designed to take (and give) a beating.",
@@ -4109,8 +4109,8 @@
   },
   {
     "market_hash_name": "USP-S | Printstream (Battle-Scarred)",
-    "marketcap": 147868882,
-    "rank": 724,
+    "marketcap": 144748273,
+    "rank": 745,
     "count": 60012,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLkjYbf7itX6vytbbZSI-WsG3SA_v5kue99XD2hkBwqjDWAm5ngby7FbFNxWZMmFuBYshW4l4bhP-_k4AXa3ohHzS_7jCNK63tj5-5TB_A7uvqAAptqBGM",
     "trades_1d": null,
@@ -4130,13 +4130,14 @@
     "steam_last_30d": 5429,
     "vcompmatFile": "/weapons/paints/legacy/cu_usp_printstream.vcompmat",
     "liquidity": 93,
-    "steam_history_scraped_at": 1784906630688
+    "steam_history_scraped_at": 1796625092255
   },
   {
     "market_hash_name": "★ Kukri Knife | Fade (Factory New)",
-    "marketcap": 339311123,
-    "rank": 270,
+    "marketcap": 338264128,
+    "rank": 274,
     "count": 28297,
+    "steam_history_scraped_at": 1796626035923,
     "render": "kukri-knife-fade_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q-vm8YZtsIc-VD2OV_uJ_t-l9AXyyzEohsGvVn4moIi-VO1N2CJR1E-UD4BXtkIXhMe2x7lbej4tEnyzgznQeN9c5PgA",
     "trades_1d": null,
@@ -4151,7 +4152,6 @@
     "trades_180d": null,
     "liquidity": 61,
     "vcompmatFile": "/weapons/paints/legacy/aa_fade.vcompmat",
-    "steam_history_scraped_at": 1784907482922,
     "steam_last_7d": 91,
     "steam_last_24h": 11,
     "steam_last_30d": 443,
@@ -4159,9 +4159,10 @@
   },
   {
     "market_hash_name": "Desert Eagle | Printstream (Factory New)",
-    "marketcap": 371596487,
-    "rank": 246,
+    "marketcap": 369030312,
+    "rank": 249,
     "count": 71283,
+    "steam_history_scraped_at": 1796623214109,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7OeRbKFsJ8-DHG6e1f1iouRoQha_nBovp3OGmdeqInyVP1V0XsYlRbEI50a5wNyzZr605AyI3t5MmCSohylAuC89_a9cBoMY9UkV",
     "render": "desert-eagle-printstream_0.07_50.avif",
     "trades_90d": null,
@@ -4179,19 +4180,18 @@
     "steam_last_30d": 1002,
     "liquidity": 71,
     "steam_last_90d": 2651,
-    "steam_last_24h": 14,
-    "steam_history_scraped_at": 1784904520051
+    "steam_last_24h": 14
   },
   {
     "market_hash_name": "AWP | Printstream (Minimal Wear)",
-    "marketcap": 443516691,
-    "rank": 189,
+    "marketcap": 443693496,
+    "rank": 194,
     "count": 88403,
     "buff_market_id": 33151,
     "description": "High risk and high reward, the infamous AWP is recognizable by its signature report and one-shot, one-kill policy. It has been custom painted with a stark black and white design and finished with pearlescent highlights.\\n\\nWHITE_1; BLACK_1; PEARLESCENT_1; BOLTACTION_1;",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_DVL0OK8Yap5M-SBC2ad_uJ_t-l9AX_qlk4k5GyAzo6ocC-QZgZxX8AjEbZY5xnrxtPjM7vnsgGIj9oTmXngznQeg3pfcPs",
     "texture": "default_ao_tga_e5dd0c66.png",
-    "steam_history_scraped_at": 1784912225541,
+    "steam_history_scraped_at": 1796630638685,
     "market_first_date": 1744099200000,
     "steam_last_90d": 4017,
     "steam_image_hash": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot621FAZ3w8zYYzRM-M-ihoWKmsj4OrzZgiUHscYiib6Q8Nj02QWw_EtsMjyhd9LEIFM3MgzX_lXvxLvr05Lt6smc1zI97QkMXi74",
@@ -4203,9 +4203,10 @@
   },
   {
     "market_hash_name": "★ Falchion Knife | Bright Water (Field-Tested)",
-    "marketcap": 66309599,
-    "rank": 1635,
+    "marketcap": 70321069,
+    "rank": 1553,
     "count": 13372,
+    "steam_history_scraped_at": 1796625611458,
     "render": "falchion-knife-bright-water_0.38.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-bF1ifwut3vt5iQSC1kCJ-4wKIn4vwNCaJP1QpAsZ0EeEN4EW6k4LvNuuw4w3ci4oQyi762C1KvCc_4-kFUvEtr7qX0V-T1kSVSQ",
     "trades_1d": null,
@@ -4223,13 +4224,12 @@
     "steam_last_30d": 1540,
     "steam_last_90d": 1686,
     "steam_last_7d": 224,
-    "steam_last_24h": 29,
-    "steam_history_scraped_at": 1784907119076
+    "steam_last_24h": 29
   },
   {
     "market_hash_name": "★ Driver Gloves | Imperial Plaid (Well-Worn)",
     "marketcap": 48298913,
-    "rank": 2157,
+    "rank": 2156,
     "count": 4286,
     "steam_last_90d": 1058,
     "steam_last_30d": 955,
@@ -4248,12 +4248,12 @@
     "trades_180d": null,
     "vcompmatFile": "/weapons/paints/legacy/slick_plaid_purple.vcompmat",
     "liquidity": 65,
-    "steam_history_scraped_at": 1784907519432
+    "steam_history_scraped_at": 1796626084690
   },
   {
     "market_hash_name": "★ M9 Bayonet | Slaughter (Minimal Wear)",
-    "marketcap": 189698583,
-    "rank": 539,
+    "marketcap": 188451287,
+    "rank": 555,
     "count": 3780,
     "render": "m9-bayonet-slaughter_0.15.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_vRzsvNocCW6khUz_WXQyN6uIH-fbFd1XJcjFuEJ50W6xofhYuu05AHdiYxNn3-viXlM7C91o7FVpU-ja-I",
@@ -4273,12 +4273,12 @@
     "steam_last_30d": 91,
     "steam_last_90d": 98,
     "steam_last_24h": 2,
-    "steam_history_scraped_at": 1784907010510
+    "steam_history_scraped_at": 1796625489765
   },
   {
     "market_hash_name": "Sir Bloody Skullhead Darryl | The Professionals",
-    "marketcap": 8678868,
-    "rank": 7142,
+    "marketcap": 8597126,
+    "rank": 7182,
     "count": 3554,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oYby8iRe_OGnZ6psLM-FD3WWk6Ajs7FtHni2lh5_smmDnNj8I3yVOFJyW5J5FLRYtxO6l9GxZu7h4AeIlcsbmjPHDP8B",
     "buff_market_id": 15344,
@@ -4294,8 +4294,8 @@
   },
   {
     "market_hash_name": "★ Stiletto Knife | Doppler (Factory New) - Phase 4",
-    "marketcap": 120716361,
-    "rank": 892,
+    "marketcap": 122704646,
+    "rank": 886,
     "count": 3347,
     "render": "stiletto-knife-doppler-phase-4_0.07.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1iUzv5mvOR7cDm7lA4i5wKJk4jxNWXGb1NxD5R1RLYNtEa8k9zkP-nk4VPeg4NAySSr3S0dvC5qtugCUvB25OSJ2JxPHqta",
@@ -4304,13 +4304,13 @@
     "description": "Historically a focal point of contention and even regulation, this Italian-style stiletto switchblade knife features a spring-loaded blade that can be deployed almost instantly with the push of a release catch. It has been painted with black and silver metallic paints using a marbleizing medium, then candy coated.\\n\\nGetting lost in its color can prove fatal",
     "vcompmatFile": "/weapons/paints/legacy/am_doppler_phase4.vcompmat",
     "liquidity": 51,
-    "steam_history_scraped_at": 1784907435350,
+    "steam_history_scraped_at": 1796625967230,
     "buff_market_id": 10001
   },
   {
     "market_hash_name": "★ Specialist Gloves | Emerald Web (Battle-Scarred)",
-    "marketcap": 35275488,
-    "rank": 2836,
+    "marketcap": 34645525,
+    "rank": 2870,
     "count": 1214,
     "render": "specialist-gloves-emerald-web_0.79.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Tk71ruQBH4jYLf-i5U-fe9V7d9JfOaD2uZ0vpJtexsXSi_kSIwtj-6kor4NzKJaQZ2DsEhFuNZsRG9xoLuMe7jtFOMgt9Ayyn8jioc7XxusrwHWaQs87qX0V8hPmPPNw",
@@ -4329,12 +4329,12 @@
     "liquidity": 46,
     "steam_last_90d": 37,
     "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784907550248
+    "steam_history_scraped_at": 1796626139558
   },
   {
     "market_hash_name": "AWP | Lightning Strike (Minimal Wear)",
-    "marketcap": 42359698,
-    "rank": 2441,
+    "marketcap": 40187647,
+    "rank": 2558,
     "count": 723,
     "render": "awp-lightning-strike_0.08_50_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_C9k4_upYLBjKf6UMWaH0dF6ueZhW2frwU1_sW2EmNyvc32RZwMpCpcjQ-EJ4xbtmt3gYezk4wzb3tpAy3mrkGoXubsGIfVN",
@@ -4354,12 +4354,12 @@
     "steam_last_24h": 1,
     "steam_last_90d": 6,
     "steam_last_30d": 2,
-    "steam_history_scraped_at": 1784904886402
+    "steam_history_scraped_at": 1796623548264
   },
   {
     "market_hash_name": "★ Talon Knife | Damascus Steel (Minimal Wear)",
-    "marketcap": 98167893,
-    "rank": 1124,
+    "marketcap": 102832768,
+    "rank": 1062,
     "count": 4110,
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWaB_up3veB6TDygqgoutzKSpYPwJiPTcAYoAsB4E-cIsRXqktKyMOzm4QWL3d4QziT53ykfu3tqtuYHBaJz8qzJz1aWxqN5i4Q",
     "render": "talon-knife-damascus-steel_0.15.png",
@@ -4379,12 +4379,12 @@
     "steam_last_30d": 585,
     "steam_last_7d": 28,
     "steam_last_24h": 4,
-    "steam_history_scraped_at": 1784907463185
+    "steam_history_scraped_at": 1796626007597
   },
   {
     "market_hash_name": "★ Sport Gloves | Blaze (Battle-Scarred)",
-    "marketcap": 5011542,
-    "rank": 9076,
+    "marketcap": 5409897,
+    "rank": 8797,
     "count": 655,
     "vcompmatFile": "/gloves/paints/volatile_02/glove_sport_flames_orange.vcompmat",
     "description": "Synthetic fabrics make these athletic gloves durable and eye-catching. It has been painted by airbrushing transparent paints over a chrome base coat.",
@@ -4395,8 +4395,8 @@
   },
   {
     "market_hash_name": "AWP | Fade (Minimal Wear)",
-    "marketcap": 15856436,
-    "rank": 5023,
+    "marketcap": 15828485,
+    "rank": 5036,
     "count": 231,
     "render": "awp-fade_0.08_50_50.avif",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w",
@@ -4416,12 +4416,12 @@
     "steam_last_90d": 2,
     "steam_last_30d": 2,
     "liquidity": 43,
-    "steam_history_scraped_at": 1784904940825
+    "steam_history_scraped_at": 1796623598673
   },
   {
     "market_hash_name": "★ Stiletto Knife | Ultraviolet (Field-Tested)",
-    "marketcap": 130366426,
-    "rank": 823,
+    "marketcap": 130820384,
+    "rank": 826,
     "count": 10088,
     "render": "stiletto-knife-ultraviolet_0.38.png",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-AAViA1PxmvORWQiy3nAgq_WzQmN-vJyqXPw4pDsMjQrQI4UPsm4fjYujh41GP3dhCyH39in5Muy11o7FVNA80vwI",
@@ -4440,13 +4440,14 @@
     "steam_last_24h": 11,
     "vcompmatFile": "/weapons/paints/legacy/so_purple.vcompmat",
     "liquidity": 68,
-    "steam_history_scraped_at": 1784907423225
+    "steam_history_scraped_at": 1796625949124
   },
   {
     "market_hash_name": "AK-47 | Vulcan (Well-Worn)",
-    "marketcap": 77984661,
+    "marketcap": 77861098,
     "rank": 1402,
     "count": 8238,
+    "steam_history_scraped_at": 1796623425228,
     "render": "ak-47-vulcan_0.45_50.avif",
     "description": "Powerful and reliable, the AK-47 is one of the most popular assault rifles in the world. It is most deadly in short, controlled bursts of fire. It has been custom painted in a sports inspired design.",
     "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uNztOh8QmeylBh1426Gz437JyrEOA5zD5N0Q-MOsEG4moe2Yrjr5w2Pid8Rnir3kGoXuUSY1H7U",
@@ -4464,7 +4465,6 @@
     "steam_last_90d": 312,
     "steam_last_30d": 136,
     "steam_last_7d": 15,
-    "steam_last_24h": 1,
-    "steam_history_scraped_at": 1784904756600
+    "steam_last_24h": 1
   }
 ]
