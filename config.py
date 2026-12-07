@@ -24,6 +24,7 @@ METAS_200_FILE = PROCESSED_DATA_DIR / "items_metas_200.json"
 # Выходные файлы
 RESULT_DETAILED_FILE = OUTPUT_DIR / "optimal_portfolio.csv"
 RESULT_AGGREGATED_FILE = OUTPUT_DIR / "optimal_portfolio_aggregated.csv"
+CUSTOM_PRICES_FILE = OUTPUT_DIR / "custom_prices_top3.csv"
 
 # Параметры API и модели
 API_BASE_URL = "https://api.pricempire.com/v4/paid"
